@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-25T02:07:59",
-      "status": "ok",
-      "video_id": "KhGEhsGak_k",
-      "title": "Demet Akalın 'Siz nereden çıktınız?' şok yanıt! #demetakalın #shorts"
-    },
-    {
       "ts": "2026-11-25T15:25:31",
       "status": "ok",
       "video_id": "naHqZxBexBw",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "UyO-ZTV0pps",
       "title": "Tolga Karel ABD'de yeni hayatı? Şok fotoğraf! #tolgakarelabdde #shorts"
+    },
+    {
+      "ts": "2026-11-28T23:31:17",
+      "status": "ok",
+      "video_id": "asaOwLBRTB0",
+      "title": "Lvbel C5, Topel'in adını neden şarkısına koydu? #lvbelc5e #shorts"
     }
   ]
 }
