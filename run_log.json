@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-25T20:54:21",
-      "status": "ok",
-      "video_id": "7YCyIsquy1A",
-      "title": "Yaşar Alptekin şampuan üretiyor! Nasıl? #yaşaralptekinin #shorts"
-    },
-    {
       "ts": "2026-11-25T23:29:52",
       "status": "ok",
       "video_id": "MOiscL3Oikw",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "Kp4MRHz4DGI",
       "title": "İdris Aybirdi ve Seray Kaya ilişkiyi nasıl bitirdi? #seraykaya #shorts"
+    },
+    {
+      "ts": "2026-11-29T19:45:09",
+      "status": "ok",
+      "video_id": "-FH-qJv7QqM",
+      "title": "Bilginer'in itirafı ne? #zülfülivanelidenhalukbilginerintürkiye #shorts"
     }
   ]
 }
