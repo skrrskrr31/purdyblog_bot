@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-25T18:54:26",
-      "status": "ok",
-      "video_id": "XUOpNicNgOY",
-      "title": "Hayden Panettiere'in 6.2 Milyon Mirası Kime? #shorts #haydenpanettiere"
-    },
-    {
       "ts": "2026-11-25T20:54:21",
       "status": "ok",
       "video_id": "7YCyIsquy1A",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "2zdefcwgh0M",
       "title": "Beyza yeni restoranını nerede açıyor? #masterchefbeyza #shorts #yemek"
+    },
+    {
+      "ts": "2026-11-29T17:15:46",
+      "status": "ok",
+      "video_id": "Kp4MRHz4DGI",
+      "title": "İdris Aybirdi ve Seray Kaya ilişkiyi nasıl bitirdi? #seraykaya #shorts"
     }
   ]
 }
