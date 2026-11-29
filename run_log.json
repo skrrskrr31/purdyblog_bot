@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-26T01:44:05",
-      "status": "ok",
-      "video_id": "J3ZujiFUHek",
-      "title": "Özcan Deniz'in gülümsemesi neyi saklıyordu? #shorts #skandal"
-    },
-    {
       "ts": "2026-11-26T14:54:58",
       "status": "ok",
       "video_id": "PdVEYeEzVek",
@@ -119,6 +113,12 @@
       "ts": "2026-11-29T22:03:31",
       "status": "error",
       "error": "YouTube upload failed"
+    },
+    {
+      "ts": "2026-11-29T23:53:41",
+      "status": "ok",
+      "video_id": "GlCWjrorVc4",
+      "title": "Bunu kimse beklemiyordu! 😮 #shorts"
     }
   ]
 }
