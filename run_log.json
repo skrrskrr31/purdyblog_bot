@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-25T23:29:52",
-      "status": "ok",
-      "video_id": "MOiscL3Oikw",
-      "title": "North West'ün gotik stili şaşırtıcı mı? #kimkardashianın #shorts"
-    },
-    {
       "ts": "2026-11-26T01:44:05",
       "status": "ok",
       "video_id": "J3ZujiFUHek",
@@ -120,6 +114,11 @@
       "status": "ok",
       "video_id": "-FH-qJv7QqM",
       "title": "Bilginer'in itirafı ne? #zülfülivanelidenhalukbilginerintürkiye #shorts"
+    },
+    {
+      "ts": "2026-11-29T22:03:31",
+      "status": "error",
+      "error": "YouTube upload failed"
     }
   ]
 }
