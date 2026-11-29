@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-25T15:25:31",
-      "status": "ok",
-      "video_id": "naHqZxBexBw",
-      "title": "TRT kameramanının gizli hastalığı neydi? #eminsarı #shorts #TRT"
-    },
-    {
       "ts": "2026-11-25T18:54:26",
       "status": "ok",
       "video_id": "XUOpNicNgOY",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "asaOwLBRTB0",
       "title": "Lvbel C5, Topel'in adını neden şarkısına koydu? #lvbelc5e #shorts"
+    },
+    {
+      "ts": "2026-11-29T14:03:20",
+      "status": "ok",
+      "video_id": "2zdefcwgh0M",
+      "title": "Beyza yeni restoranını nerede açıyor? #masterchefbeyza #shorts #yemek"
     }
   ]
 }
