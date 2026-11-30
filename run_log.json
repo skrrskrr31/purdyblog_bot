@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-26T18:43:08",
-      "status": "ok",
-      "video_id": "PExoJXwpp-w",
-      "title": "Eşi 48 Yılda Nerede? Şok Açıklama #mustafakeserin #shorts #muzik"
-    },
-    {
       "ts": "2026-11-26T20:45:33",
       "status": "ok",
       "video_id": "-uc0gIeuS-g",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "gUtfmbVKz5I",
       "title": "Ricky Gervais'in 24M£ artışı neydi? #rickygervaisin #shorts #para"
+    },
+    {
+      "ts": "2026-11-30T21:45:57",
+      "status": "ok",
+      "video_id": "3b7lM2uVE-w",
+      "title": "Lauren Goodger 19 kilo verdi, itiraf! Nasıl? #laurengoodger #shorts"
     }
   ]
 }
