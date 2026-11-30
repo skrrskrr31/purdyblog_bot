@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-26T14:54:58",
-      "status": "ok",
-      "video_id": "PdVEYeEzVek",
-      "title": "Ormanda diş çeken sahte dişçi kim? Şok! #mügeanlıda #shorts #gerçek"
-    },
-    {
       "ts": "2026-11-26T18:43:08",
       "status": "ok",
       "video_id": "PExoJXwpp-w",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "GlCWjrorVc4",
       "title": "Bunu kimse beklemiyordu! 😮 #shorts"
+    },
+    {
+      "ts": "2026-11-30T16:44:22",
+      "status": "ok",
+      "video_id": "gUtfmbVKz5I",
+      "title": "Ricky Gervais'in 24M£ artışı neydi? #rickygervaisin #shorts #para"
     }
   ]
 }
