@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-27T14:52:01",
-      "status": "ok",
-      "video_id": "g-xOZu8uxWA",
-      "title": "70'li adam 4,5M TL'yi 20'li kıza gönderdi! Şok! #esraerolun #shorts"
-    },
-    {
       "ts": "2026-11-27T18:33:29",
       "status": "ok",
       "video_id": "FoOoRqh65og",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "DFPF8YM7rGg",
       "title": "Babasıyla Çektiği Şok Fotoğrafı Nedir? #burcuözberkin #shorts #gizem"
+    },
+    {
+      "ts": "2026-12-01T23:39:49",
+      "status": "ok",
+      "video_id": "tej6lxK1B5g",
+      "title": "Hayata dönmek ne hissettirir? İlyas İlbey şokta! #i̇lyasi̇lbey #shorts"
     }
   ]
 }
