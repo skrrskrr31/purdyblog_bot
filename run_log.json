@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-26T23:33:13",
-      "status": "ok",
-      "video_id": "-r7jTRnRzF4",
-      "title": "Emily Ratajkowski OnlyFans'te ne? #shorts #emilyratajkowskionlyfans"
-    },
-    {
       "ts": "2026-11-27T01:37:38",
       "status": "ok",
       "video_id": "9Z6DwtGY2Uk",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "aEadRjRr2cU",
       "title": "Su Kutlu'nun elbisesi neden azizliğe uğradı? #sukutlu #shorts #magazin"
+    },
+    {
+      "ts": "2026-12-01T05:35:35",
+      "status": "ok",
+      "video_id": "U4i53dailDg",
+      "title": "Barış Özbay markete çıktı: Zaferi neydi? #barışözbay #shorts #deprem"
     }
   ]
 }
