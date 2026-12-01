@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-27T01:37:38",
-      "status": "ok",
-      "video_id": "9Z6DwtGY2Uk",
-      "title": "Şeyma Subaşı uyuşturucu soruşturmasında! #listedeşeymasubaşı #shorts"
-    },
-    {
       "ts": "2026-11-27T14:52:01",
       "status": "ok",
       "video_id": "g-xOZu8uxWA",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "U4i53dailDg",
       "title": "Barış Özbay markete çıktı: Zaferi neydi? #barışözbay #shorts #deprem"
+    },
+    {
+      "ts": "2026-12-01T08:28:00",
+      "status": "ok",
+      "video_id": "DFPF8YM7rGg",
+      "title": "Babasıyla Çektiği Şok Fotoğrafı Nedir? #burcuözberkin #shorts #gizem"
     }
   ]
 }
