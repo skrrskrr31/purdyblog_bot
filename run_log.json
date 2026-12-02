@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-28T01:17:27",
-      "status": "ok",
-      "video_id": "JtizeltPIbY",
-      "title": "Ailemi terbiye ettim! Buse Korkmaz neyi itiraf etti? #shorts #Maddy"
-    },
-    {
       "ts": "2026-11-28T14:00:49",
       "status": "ok",
       "video_id": "bfIyiCjBwRE",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "UGHLqo8arvw",
       "title": "Bu 186 karatlık elmas kolyeyi kim koruyor? #jenniferlopezin #shorts"
+    },
+    {
+      "ts": "2026-12-02T15:00:15",
+      "status": "ok",
+      "video_id": "zipWPUUFb1A",
+      "title": "Selda Bağcan yeğenine karşı kaldırıma dedi? #shorts #seldabağcandan"
     }
   ]
 }
