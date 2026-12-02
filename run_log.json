@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-27T20:30:51",
-      "status": "ok",
-      "video_id": "AJBEYsH6mjo",
-      "title": "Yargıtay kararı bozuldu? Ahmet Kaya filmi mahkemede! #shorts #ahmetkayanın"
-    },
-    {
       "ts": "2026-11-27T23:16:07",
       "status": "ok",
       "video_id": "BUrvTxr9XhI",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "IciZm5TXDgA",
       "title": "Evine izinsiz girdi, notu kim bıraktı? #danlabilice #shorts #skandal"
+    },
+    {
+      "ts": "2026-12-02T09:52:25",
+      "status": "ok",
+      "video_id": "MnvDC83DXjk",
+      "title": "Arzum Onan’ın 2,5 yıllık aşkı neden bitti? #arzumonanın #shorts"
     }
   ]
 }
