@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-27T18:33:29",
-      "status": "ok",
-      "video_id": "FoOoRqh65og",
-      "title": "Şener Üşümezsoy ayak bileğiyle ne dedi? #şenerüşümezsoydan #shorts"
-    },
-    {
       "ts": "2026-11-27T20:30:51",
       "status": "ok",
       "video_id": "AJBEYsH6mjo",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "tej6lxK1B5g",
       "title": "Hayata dönmek ne hissettirir? İlyas İlbey şokta! #i̇lyasi̇lbey #shorts"
+    },
+    {
+      "ts": "2026-12-02T06:16:37",
+      "status": "ok",
+      "video_id": "IciZm5TXDgA",
+      "title": "Evine izinsiz girdi, notu kim bıraktı? #danlabilice #shorts #skandal"
     }
   ]
 }
