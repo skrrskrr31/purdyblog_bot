@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-28T23:31:17",
-      "status": "ok",
-      "video_id": "asaOwLBRTB0",
-      "title": "Lvbel C5, Topel'in adını neden şarkısına koydu? #lvbelc5e #shorts"
-    },
-    {
       "ts": "2026-11-29T14:03:20",
       "status": "ok",
       "video_id": "2zdefcwgh0M",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "NW5tyBNl6eQ",
       "title": "Ölü dostu buzda sakladı mı? Şok! #hasancankayanın #shorts #konuşanlar"
+    },
+    {
+      "ts": "2026-12-03T19:26:37",
+      "status": "ok",
+      "video_id": "WiuKPUZgnBY",
+      "title": "Başkasının Hayatı’ 11. Bölümde veda mı? #başkalarınınhayatı #shorts #TV"
     }
   ]
 }
