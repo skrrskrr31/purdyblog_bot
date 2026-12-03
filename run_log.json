@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-28T22:03:45",
-      "status": "ok",
-      "video_id": "UyO-ZTV0pps",
-      "title": "Tolga Karel ABD'de yeni hayatı? Şok fotoğraf! #tolgakarelabdde #shorts"
-    },
-    {
       "ts": "2026-11-28T23:31:17",
       "status": "ok",
       "video_id": "asaOwLBRTB0",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "Yt6GLpk1lQg",
       "title": "Gemide Ölen Arkadaş Buzlukta Saklandı! Neden? #shorts #konuşanlar"
+    },
+    {
+      "ts": "2026-12-03T17:04:59",
+      "status": "ok",
+      "video_id": "NW5tyBNl6eQ",
+      "title": "Ölü dostu buzda sakladı mı? Şok! #hasancankayanın #shorts #konuşanlar"
     }
   ]
 }
