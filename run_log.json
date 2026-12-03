@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-28T17:15:11",
-      "status": "ok",
-      "video_id": "naP5lNx_adk",
-      "title": "Linet Beşiktaş maçında neyi itiraf etti? #linetbeşiktaş #shorts #gerçek"
-    },
-    {
       "ts": "2026-11-28T19:24:23",
       "status": "ok",
       "video_id": "D6Iebds7ZrI",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "gHfvWz5zuf8",
       "title": "Peker Ural’ın 'Hiçbir dizi tutmadı' iddiasına ne dedi? #pekeraçıkalının #shorts"
+    },
+    {
+      "ts": "2026-12-03T10:48:15",
+      "status": "ok",
+      "video_id": "EgSnAPXpwJg",
+      "title": "İkiz mi? Oktay Kaynarca ve kardeşi aynı! #oktaykaynarcanın #shorts"
     }
   ]
 }
