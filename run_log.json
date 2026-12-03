@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-28T14:00:49",
-      "status": "ok",
-      "video_id": "bfIyiCjBwRE",
-      "title": "Cansu Taşkın Yılmaz Erdoğan’ın yanında hapse girdi #shorts #yılmazerdoğan"
-    },
-    {
       "ts": "2026-11-28T17:15:11",
       "status": "ok",
       "video_id": "naP5lNx_adk",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "zipWPUUFb1A",
       "title": "Selda Bağcan yeğenine karşı kaldırıma dedi? #shorts #seldabağcandan"
+    },
+    {
+      "ts": "2026-12-03T04:47:33",
+      "status": "ok",
+      "video_id": "gHfvWz5zuf8",
+      "title": "Peker Ural’ın 'Hiçbir dizi tutmadı' iddiasına ne dedi? #pekeraçıkalının #shorts"
     }
   ]
 }
