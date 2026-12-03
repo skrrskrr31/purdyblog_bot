@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-28T19:24:23",
-      "status": "ok",
-      "video_id": "D6Iebds7ZrI",
-      "title": "Ameliyatı olmadan taburcu! Nasıl oldu? #yavuzbingölü #shorts"
-    },
-    {
       "ts": "2026-11-28T22:03:45",
       "status": "ok",
       "video_id": "UyO-ZTV0pps",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "EgSnAPXpwJg",
       "title": "İkiz mi? Oktay Kaynarca ve kardeşi aynı! #oktaykaynarcanın #shorts"
+    },
+    {
+      "ts": "2026-12-03T14:14:13",
+      "status": "ok",
+      "video_id": "Yt6GLpk1lQg",
+      "title": "Gemide Ölen Arkadaş Buzlukta Saklandı! Neden? #shorts #konuşanlar"
     }
   ]
 }
