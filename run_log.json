@@ -2,11 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-29T22:03:31",
-      "status": "error",
-      "error": "YouTube upload failed"
-    },
-    {
       "ts": "2026-11-29T23:53:41",
       "status": "ok",
       "video_id": "GlCWjrorVc4",
@@ -119,6 +114,12 @@
       "status": "ok",
       "video_id": "cM3JN6Xi_Eo",
       "title": "Muhtemel Aşk 26. Bölümde Neden Sonlanıyor? #shorts #TV"
+    },
+    {
+      "ts": "2026-12-04T22:23:19",
+      "status": "ok",
+      "video_id": "u8BXlkLT-yo",
+      "title": "Ses Tiyatrosu'na yardım etmiyor mu? #deryaşensoydansestiyatrosu #shorts"
     }
   ]
 }
