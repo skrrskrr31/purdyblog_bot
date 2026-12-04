@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-29T17:15:46",
-      "status": "ok",
-      "video_id": "Kp4MRHz4DGI",
-      "title": "İdris Aybirdi ve Seray Kaya ilişkiyi nasıl bitirdi? #seraykaya #shorts"
-    },
-    {
       "ts": "2026-11-29T19:45:09",
       "status": "ok",
       "video_id": "-FH-qJv7QqM",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "w_E9xxwwgKg",
       "title": "Yıldız Kien Spiller kayboldu, nerede? #shorts #thewalkingdeadin"
+    },
+    {
+      "ts": "2026-12-04T17:31:57",
+      "status": "ok",
+      "video_id": "oNRu7fU6O_M",
+      "title": "Blok3'e 3 Milyon Dolarlık Çifte Yemek Teklifi! Gerçek mi? #shorts #rap"
     }
   ]
 }
