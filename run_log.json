@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-29T19:45:09",
-      "status": "ok",
-      "video_id": "-FH-qJv7QqM",
-      "title": "Bilginer'in itirafı ne? #zülfülivanelidenhalukbilginerintürkiye #shorts"
-    },
-    {
       "ts": "2026-11-29T22:03:31",
       "status": "error",
       "error": "YouTube upload failed"
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "oNRu7fU6O_M",
       "title": "Blok3'e 3 Milyon Dolarlık Çifte Yemek Teklifi! Gerçek mi? #shorts #rap"
+    },
+    {
+      "ts": "2026-12-04T20:08:57",
+      "status": "ok",
+      "video_id": "cM3JN6Xi_Eo",
+      "title": "Muhtemel Aşk 26. Bölümde Neden Sonlanıyor? #shorts #TV"
     }
   ]
 }
