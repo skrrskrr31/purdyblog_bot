@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-29T14:03:20",
-      "status": "ok",
-      "video_id": "2zdefcwgh0M",
-      "title": "Beyza yeni restoranını nerede açıyor? #masterchefbeyza #shorts #yemek"
-    },
-    {
       "ts": "2026-11-29T17:15:46",
       "status": "ok",
       "video_id": "Kp4MRHz4DGI",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "WiuKPUZgnBY",
       "title": "Başkasının Hayatı’ 11. Bölümde veda mı? #başkalarınınhayatı #shorts #TV"
+    },
+    {
+      "ts": "2026-12-04T05:50:30",
+      "status": "ok",
+      "video_id": "w_E9xxwwgKg",
+      "title": "Yıldız Kien Spiller kayboldu, nerede? #shorts #thewalkingdeadin"
     }
   ]
 }
