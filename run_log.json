@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-30T16:44:22",
-      "status": "ok",
-      "video_id": "gUtfmbVKz5I",
-      "title": "Ricky Gervais'in 24M£ artışı neydi? #rickygervaisin #shorts #para"
-    },
-    {
       "ts": "2026-11-30T21:45:57",
       "status": "ok",
       "video_id": "3b7lM2uVE-w",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "-0zjR2uNE7g",
       "title": "İrem Derici'nin gizli epilepsi hikayesi! #i̇remderici #shorts #sağlık"
+    },
+    {
+      "ts": "2026-12-05T14:08:32",
+      "status": "ok",
+      "video_id": "G6X-v8-XmYo",
+      "title": "Su Kutlu 25'e kadar 15 yaşında mı oynadı? #shorts #oyuncu #sukutlunun"
     }
   ]
 }
