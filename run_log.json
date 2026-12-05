@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-01T00:44:09",
-      "status": "ok",
-      "video_id": "aEadRjRr2cU",
-      "title": "Su Kutlu'nun elbisesi neden azizliğe uğradı? #sukutlu #shorts #magazin"
-    },
-    {
       "ts": "2026-12-01T05:35:35",
       "status": "ok",
       "video_id": "U4i53dailDg",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "_vVsAjI-nos",
       "title": "Öğretmen pozlarıyla velileri ayağa kaldırdı! Nasıl? #shorts #fitness"
+    },
+    {
+      "ts": "2026-12-05T19:43:55",
+      "status": "ok",
+      "video_id": "hRvna3AwHXU",
+      "title": "19 gün sonra Killa Hakan ne söyledi? #killahakandan #shorts #rap"
     }
   ]
 }
