@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-01T08:28:00",
-      "status": "ok",
-      "video_id": "DFPF8YM7rGg",
-      "title": "Babasıyla Çektiği Şok Fotoğrafı Nedir? #burcuözberkin #shorts #gizem"
-    },
-    {
       "ts": "2026-12-01T23:39:49",
       "status": "ok",
       "video_id": "tej6lxK1B5g",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "NrIykDnsRFM",
       "title": "Mazhar Alanson'un hali nasıl bu kadar ince? #mazharalansonun #shorts"
+    },
+    {
+      "ts": "2026-12-05T23:56:33",
+      "status": "ok",
+      "video_id": "Fq4VNBXfOCQ",
+      "title": "Gülşen Bubikoğlu 72'de tek dileği ne? #gülşenbubikoğlunun #shorts"
     }
   ]
 }
