@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-01T05:35:35",
-      "status": "ok",
-      "video_id": "U4i53dailDg",
-      "title": "Barış Özbay markete çıktı: Zaferi neydi? #barışözbay #shorts #deprem"
-    },
-    {
       "ts": "2026-12-01T08:28:00",
       "status": "ok",
       "video_id": "DFPF8YM7rGg",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "hRvna3AwHXU",
       "title": "19 gün sonra Killa Hakan ne söyledi? #killahakandan #shorts #rap"
+    },
+    {
+      "ts": "2026-12-05T22:12:32",
+      "status": "ok",
+      "video_id": "NrIykDnsRFM",
+      "title": "Mazhar Alanson'un hali nasıl bu kadar ince? #mazharalansonun #shorts"
     }
   ]
 }
