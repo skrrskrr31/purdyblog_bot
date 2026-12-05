@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-11-30T21:45:57",
-      "status": "ok",
-      "video_id": "3b7lM2uVE-w",
-      "title": "Lauren Goodger 19 kilo verdi, itiraf! Nasıl? #laurengoodger #shorts"
-    },
-    {
       "ts": "2026-12-01T00:44:09",
       "status": "ok",
       "video_id": "aEadRjRr2cU",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "G6X-v8-XmYo",
       "title": "Su Kutlu 25'e kadar 15 yaşında mı oynadı? #shorts #oyuncu #sukutlunun"
+    },
+    {
+      "ts": "2026-12-05T17:36:20",
+      "status": "ok",
+      "video_id": "_vVsAjI-nos",
+      "title": "Öğretmen pozlarıyla velileri ayağa kaldırdı! Nasıl? #shorts #fitness"
     }
   ]
 }
