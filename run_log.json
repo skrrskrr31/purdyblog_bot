@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-01T23:39:49",
-      "status": "ok",
-      "video_id": "tej6lxK1B5g",
-      "title": "Hayata dönmek ne hissettirir? İlyas İlbey şokta! #i̇lyasi̇lbey #shorts"
-    },
-    {
       "ts": "2026-12-02T06:16:37",
       "status": "ok",
       "video_id": "IciZm5TXDgA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "Fq4VNBXfOCQ",
       "title": "Gülşen Bubikoğlu 72'de tek dileği ne? #gülşenbubikoğlunun #shorts"
+    },
+    {
+      "ts": "2026-12-06T14:17:16",
+      "status": "ok",
+      "video_id": "y11KIXhb8Ic",
+      "title": "Nazara karşı muska neydi? Sevim Emre açıkladı! #shorts #sevimemre"
     }
   ]
 }
