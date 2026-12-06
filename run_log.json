@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-02T12:58:01",
-      "status": "ok",
-      "video_id": "UGHLqo8arvw",
-      "title": "Bu 186 karatlık elmas kolyeyi kim koruyor? #jenniferlopezin #shorts"
-    },
-    {
       "ts": "2026-12-02T15:00:15",
       "status": "ok",
       "video_id": "zipWPUUFb1A",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "pIWgFLsAwG4",
       "title": "Simge Sağın'ın sahnedeki çarpıcı kombini neydi? #simgesağından #shorts"
+    },
+    {
+      "ts": "2026-12-06T22:17:45",
+      "status": "ok",
+      "video_id": "xKeynEUnyDc",
+      "title": "Glenn Close'un sette altını ıslattığı ortaya çıktı! #shorts #Hollywood"
     }
   ]
 }
