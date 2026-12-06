@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-02T06:16:37",
-      "status": "ok",
-      "video_id": "IciZm5TXDgA",
-      "title": "Evine izinsiz girdi, notu kim bıraktı? #danlabilice #shorts #skandal"
-    },
-    {
       "ts": "2026-12-02T09:52:25",
       "status": "ok",
       "video_id": "MnvDC83DXjk",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "y11KIXhb8Ic",
       "title": "Nazara karşı muska neydi? Sevim Emre açıkladı! #shorts #sevimemre"
+    },
+    {
+      "ts": "2026-12-06T17:32:39",
+      "status": "ok",
+      "video_id": "uzeFPWwfOt0",
+      "title": "Elbisesi çok mu kısa? Şok an! #hayalköseoğlunun #shorts #gal"
     }
   ]
 }
