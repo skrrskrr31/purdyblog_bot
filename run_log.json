@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-02T09:52:25",
-      "status": "ok",
-      "video_id": "MnvDC83DXjk",
-      "title": "Arzum Onan’ın 2,5 yıllık aşkı neden bitti? #arzumonanın #shorts"
-    },
-    {
       "ts": "2026-12-02T12:58:01",
       "status": "ok",
       "video_id": "UGHLqo8arvw",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "uzeFPWwfOt0",
       "title": "Elbisesi çok mu kısa? Şok an! #hayalköseoğlunun #shorts #gal"
+    },
+    {
+      "ts": "2026-12-06T19:44:20",
+      "status": "ok",
+      "video_id": "pIWgFLsAwG4",
+      "title": "Simge Sağın'ın sahnedeki çarpıcı kombini neydi? #simgesağından #shorts"
     }
   ]
 }
