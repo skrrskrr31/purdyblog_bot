@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-02T15:00:15",
-      "status": "ok",
-      "video_id": "zipWPUUFb1A",
-      "title": "Selda Bağcan yeğenine karşı kaldırıma dedi? #shorts #seldabağcandan"
-    },
-    {
       "ts": "2026-12-03T04:47:33",
       "status": "ok",
       "video_id": "gHfvWz5zuf8",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "xKeynEUnyDc",
       "title": "Glenn Close'un sette altını ıslattığı ortaya çıktı! #shorts #Hollywood"
+    },
+    {
+      "ts": "2026-12-07T00:02:36",
+      "status": "ok",
+      "video_id": "HpCTOIj_eUo",
+      "title": "5 haftalık bebek ölümünde kim suçlu? Leida tutuklandı #shorts #news"
     }
   ]
 }
