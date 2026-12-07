@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-03T10:48:15",
-      "status": "ok",
-      "video_id": "EgSnAPXpwJg",
-      "title": "İkiz mi? Oktay Kaynarca ve kardeşi aynı! #oktaykaynarcanın #shorts"
-    },
-    {
       "ts": "2026-12-03T14:14:13",
       "status": "ok",
       "video_id": "Yt6GLpk1lQg",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "VO0YbCTafxA",
       "title": "Taylor Swift hamile mi? Story 5'te gizli işaret! #taylorswift #shorts"
+    },
+    {
+      "ts": "2026-12-07T22:14:47",
+      "status": "ok",
+      "video_id": "4BwILIk7ExI",
+      "title": "Gündem olan olay! Detaylar burada #shorts"
     }
   ]
 }
