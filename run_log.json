@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-03T04:47:33",
-      "status": "ok",
-      "video_id": "gHfvWz5zuf8",
-      "title": "Peker Ural’ın 'Hiçbir dizi tutmadı' iddiasına ne dedi? #pekeraçıkalının #shorts"
-    },
-    {
       "ts": "2026-12-03T10:48:15",
       "status": "ok",
       "video_id": "EgSnAPXpwJg",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "HpCTOIj_eUo",
       "title": "5 haftalık bebek ölümünde kim suçlu? Leida tutuklandı #shorts #news"
+    },
+    {
+      "ts": "2026-12-07T16:48:23",
+      "status": "ok",
+      "video_id": "VO0YbCTafxA",
+      "title": "Taylor Swift hamile mi? Story 5'te gizli işaret! #taylorswift #shorts"
     }
   ]
 }
