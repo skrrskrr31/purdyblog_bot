@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-04T17:31:57",
-      "status": "ok",
-      "video_id": "oNRu7fU6O_M",
-      "title": "Blok3'e 3 Milyon Dolarlık Çifte Yemek Teklifi! Gerçek mi? #shorts #rap"
-    },
-    {
       "ts": "2026-12-04T20:08:57",
       "status": "ok",
       "video_id": "cM3JN6Xi_Eo",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "qNEukZPI1wM",
       "title": "Anya Taylor-Joy'un kanlı elbisesinin sırrı ne? #shorts #Dune"
+    },
+    {
+      "ts": "2026-12-08T20:59:50",
+      "status": "ok",
+      "video_id": "dq3ntSvmCO8",
+      "title": "Burcu Esmersoy'un reklam setindeki şok an? #shorts #burcuesmersoyun"
     }
   ]
 }
