@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-03T19:26:37",
-      "status": "ok",
-      "video_id": "WiuKPUZgnBY",
-      "title": "Başkasının Hayatı’ 11. Bölümde veda mı? #başkalarınınhayatı #shorts #TV"
-    },
-    {
       "ts": "2026-12-04T05:50:30",
       "status": "ok",
       "video_id": "w_E9xxwwgKg",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "zyUVT3SJ0KA",
       "title": "Açelya Akkoyun ağabeyine ne sakladı? #shorts #açelyaakkoyunun"
+    },
+    {
+      "ts": "2026-12-08T06:02:42",
+      "status": "ok",
+      "video_id": "otg-8kifq8E",
+      "title": "İlker Kaleli, Sıla'yla Ayrılığın Şok Nedeni? #i̇lkerkalelisıla #shorts"
     }
   ]
 }
