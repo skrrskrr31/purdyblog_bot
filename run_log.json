@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-03T14:14:13",
-      "status": "ok",
-      "video_id": "Yt6GLpk1lQg",
-      "title": "Gemide Ölen Arkadaş Buzlukta Saklandı! Neden? #shorts #konuşanlar"
-    },
-    {
       "ts": "2026-12-03T17:04:59",
       "status": "ok",
       "video_id": "NW5tyBNl6eQ",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "4BwILIk7ExI",
       "title": "Gündem olan olay! Detaylar burada #shorts"
+    },
+    {
+      "ts": "2026-12-08T01:00:55",
+      "status": "ok",
+      "video_id": "Q4lmyPs7UGs",
+      "title": "Cemre Baysel, Emirhan Topçu neden takibi bıraktı? #cemrebaysel #shorts"
     }
   ]
 }
