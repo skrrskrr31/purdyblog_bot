@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-03T17:04:59",
-      "status": "ok",
-      "video_id": "NW5tyBNl6eQ",
-      "title": "Ölü dostu buzda sakladı mı? Şok! #hasancankayanın #shorts #konuşanlar"
-    },
-    {
       "ts": "2026-12-03T19:26:37",
       "status": "ok",
       "video_id": "WiuKPUZgnBY",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "Q4lmyPs7UGs",
       "title": "Cemre Baysel, Emirhan Topçu neden takibi bıraktı? #cemrebaysel #shorts"
+    },
+    {
+      "ts": "2026-12-08T04:02:48",
+      "status": "ok",
+      "video_id": "zyUVT3SJ0KA",
+      "title": "Açelya Akkoyun ağabeyine ne sakladı? #shorts #açelyaakkoyunun"
     }
   ]
 }
