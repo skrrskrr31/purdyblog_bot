@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-04T20:08:57",
-      "status": "ok",
-      "video_id": "cM3JN6Xi_Eo",
-      "title": "Muhtemel Aşk 26. Bölümde Neden Sonlanıyor? #shorts #TV"
-    },
-    {
       "ts": "2026-12-04T22:23:19",
       "status": "ok",
       "video_id": "u8BXlkLT-yo",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "dq3ntSvmCO8",
       "title": "Burcu Esmersoy'un reklam setindeki şok an? #shorts #burcuesmersoyun"
+    },
+    {
+      "ts": "2026-12-08T22:52:36",
+      "status": "ok",
+      "video_id": "SXdHh-6WEuQ",
+      "title": "Wilma Elles annesinden evden gönderildi! Nasıl? #wilmaellesten #shorts"
     }
   ]
 }
