@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-04T05:50:30",
-      "status": "ok",
-      "video_id": "w_E9xxwwgKg",
-      "title": "Yıldız Kien Spiller kayboldu, nerede? #shorts #thewalkingdeadin"
-    },
-    {
       "ts": "2026-12-04T17:31:57",
       "status": "ok",
       "video_id": "oNRu7fU6O_M",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "otg-8kifq8E",
       "title": "İlker Kaleli, Sıla'yla Ayrılığın Şok Nedeni? #i̇lkerkalelisıla #shorts"
+    },
+    {
+      "ts": "2026-12-08T16:28:53",
+      "status": "ok",
+      "video_id": "qNEukZPI1wM",
+      "title": "Anya Taylor-Joy'un kanlı elbisesinin sırrı ne? #shorts #Dune"
     }
   ]
 }
