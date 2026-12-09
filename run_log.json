@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-04T22:23:19",
-      "status": "ok",
-      "video_id": "u8BXlkLT-yo",
-      "title": "Ses Tiyatrosu'na yardım etmiyor mu? #deryaşensoydansestiyatrosu #shorts"
-    },
-    {
       "ts": "2026-12-05T00:47:57",
       "status": "ok",
       "video_id": "-0zjR2uNE7g",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "SXdHh-6WEuQ",
       "title": "Wilma Elles annesinden evden gönderildi! Nasıl? #wilmaellesten #shorts"
+    },
+    {
+      "ts": "2026-12-09T01:12:50",
+      "status": "ok",
+      "video_id": "SCdkK-yv8_c",
+      "title": "Elizabeth Hurley 61'de formunun sırrı ne? #elizabethhurley #shorts"
     }
   ]
 }
