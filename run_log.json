@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-05T14:08:32",
-      "status": "ok",
-      "video_id": "G6X-v8-XmYo",
-      "title": "Su Kutlu 25'e kadar 15 yaşında mı oynadı? #shorts #oyuncu #sukutlunun"
-    },
-    {
       "ts": "2026-12-05T17:36:20",
       "status": "ok",
       "video_id": "_vVsAjI-nos",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "RGEV7WWElrw",
       "title": "Erol Taş'ın boks ringindeki gizli geçmişi neydi? #eroltaşın #shorts"
+    },
+    {
+      "ts": "2026-12-09T18:46:33",
+      "status": "ok",
+      "video_id": "fpjPPDr0JUk",
+      "title": "İntikam elbisesi 300k$'a çıktı! Şok mu? #prensesdiananın #shorts #royal"
     }
   ]
 }
