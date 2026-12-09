@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-05T17:36:20",
-      "status": "ok",
-      "video_id": "_vVsAjI-nos",
-      "title": "Öğretmen pozlarıyla velileri ayağa kaldırdı! Nasıl? #shorts #fitness"
-    },
-    {
       "ts": "2026-12-05T19:43:55",
       "status": "ok",
       "video_id": "hRvna3AwHXU",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "fpjPPDr0JUk",
       "title": "İntikam elbisesi 300k$'a çıktı! Şok mu? #prensesdiananın #shorts #royal"
+    },
+    {
+      "ts": "2026-12-09T23:46:35",
+      "status": "ok",
+      "video_id": "qY1JKnpZHyI",
+      "title": "4 Yaşında Setlerde Çalışan Helin Kandemir'i Kim Biliyor? #shorts #çocuk"
     }
   ]
 }
