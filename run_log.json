@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-06T14:17:16",
-      "status": "ok",
-      "video_id": "y11KIXhb8Ic",
-      "title": "Nazara karşı muska neydi? Sevim Emre açıkladı! #shorts #sevimemre"
-    },
-    {
       "ts": "2026-12-06T17:32:39",
       "status": "ok",
       "video_id": "uzeFPWwfOt0",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "PYhnYP2OT-0",
       "title": "Ajda Pekkan'ın 373 şarkısı neden aniden sessiz? #shorts #ajdapekkanın"
+    },
+    {
+      "ts": "2026-12-10T20:43:51",
+      "status": "ok",
+      "video_id": "WfYzLRe_MvU",
+      "title": "İrem Derici'nin fotoğrafı çıktı! Kim bu? #i̇remdericinin #shorts #eski"
     }
   ]
 }
