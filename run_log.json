@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-05T19:43:55",
-      "status": "ok",
-      "video_id": "hRvna3AwHXU",
-      "title": "19 gün sonra Killa Hakan ne söyledi? #killahakandan #shorts #rap"
-    },
-    {
       "ts": "2026-12-05T22:12:32",
       "status": "ok",
       "video_id": "NrIykDnsRFM",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "qY1JKnpZHyI",
       "title": "4 Yaşında Setlerde Çalışan Helin Kandemir'i Kim Biliyor? #shorts #çocuk"
+    },
+    {
+      "ts": "2026-12-10T02:01:11",
+      "status": "ok",
+      "video_id": "R1Q8tiDMrkA",
+      "title": "Khloe Kardashian saçlarıyla kim? #shorts #khloekardashian #hair"
     }
   ]
 }
