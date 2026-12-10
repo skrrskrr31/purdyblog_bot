@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-05T23:56:33",
-      "status": "ok",
-      "video_id": "Fq4VNBXfOCQ",
-      "title": "Gülşen Bubikoğlu 72'de tek dileği ne? #gülşenbubikoğlunun #shorts"
-    },
-    {
       "ts": "2026-12-06T14:17:16",
       "status": "ok",
       "video_id": "y11KIXhb8Ic",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "8pm9jOwKNEs",
       "title": "Erkoç Yaren Dağ’a İddia Attı! Ne oldu? #shorts #kısmetseolurda"
+    },
+    {
+      "ts": "2026-12-10T07:29:26",
+      "status": "ok",
+      "video_id": "PYhnYP2OT-0",
+      "title": "Ajda Pekkan'ın 373 şarkısı neden aniden sessiz? #shorts #ajdapekkanın"
     }
   ]
 }
