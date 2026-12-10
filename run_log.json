@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-05T22:12:32",
-      "status": "ok",
-      "video_id": "NrIykDnsRFM",
-      "title": "Mazhar Alanson'un hali nasıl bu kadar ince? #mazharalansonun #shorts"
-    },
-    {
       "ts": "2026-12-05T23:56:33",
       "status": "ok",
       "video_id": "Fq4VNBXfOCQ",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "R1Q8tiDMrkA",
       "title": "Khloe Kardashian saçlarıyla kim? #shorts #khloekardashian #hair"
+    },
+    {
+      "ts": "2026-12-10T05:33:14",
+      "status": "ok",
+      "video_id": "8pm9jOwKNEs",
+      "title": "Erkoç Yaren Dağ’a İddia Attı! Ne oldu? #shorts #kısmetseolurda"
     }
   ]
 }
