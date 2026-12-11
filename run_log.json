@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-07T00:02:36",
-      "status": "ok",
-      "video_id": "HpCTOIj_eUo",
-      "title": "5 haftalık bebek ölümünde kim suçlu? Leida tutuklandı #shorts #news"
-    },
-    {
       "ts": "2026-12-07T16:48:23",
       "status": "ok",
       "video_id": "VO0YbCTafxA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "XrAC9bjTDUY",
       "title": "Cinayet öncesi mesajlar silindi! Neden? #kubilaykaankundakçının #shorts"
+    },
+    {
+      "ts": "2026-12-11T09:04:00",
+      "status": "ok",
+      "video_id": "rhpHmoKoY_s",
+      "title": "İdo Tatlıses 26 bin TL'lik gaz faturasına ne dedi? #i̇dotatlıses #shorts"
     }
   ]
 }
