@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-07T16:48:23",
-      "status": "ok",
-      "video_id": "VO0YbCTafxA",
-      "title": "Taylor Swift hamile mi? Story 5'te gizli işaret! #taylorswift #shorts"
-    },
-    {
       "ts": "2026-12-07T22:14:47",
       "status": "ok",
       "video_id": "4BwILIk7ExI",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "rhpHmoKoY_s",
       "title": "İdo Tatlıses 26 bin TL'lik gaz faturasına ne dedi? #i̇dotatlıses #shorts"
+    },
+    {
+      "ts": "2026-12-11T21:51:07",
+      "status": "ok",
+      "video_id": "yUqCBhbbNJM",
+      "title": "Hande Subaşı Romada evlendi! Balayı nerede? #shorts #handesubaşıromada"
     }
   ]
 }
