@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-06T22:17:45",
-      "status": "ok",
-      "video_id": "xKeynEUnyDc",
-      "title": "Glenn Close'un sette altını ıslattığı ortaya çıktı! #shorts #Hollywood"
-    },
-    {
       "ts": "2026-12-07T00:02:36",
       "status": "ok",
       "video_id": "HpCTOIj_eUo",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "TDggL8yRO2A",
       "title": "1991'in efsanesi şimdi nasıl görünüyor? #shorts #model #denizpulaşın"
+    },
+    {
+      "ts": "2026-12-11T07:30:27",
+      "status": "ok",
+      "video_id": "XrAC9bjTDUY",
+      "title": "Cinayet öncesi mesajlar silindi! Neden? #kubilaykaankundakçının #shorts"
     }
   ]
 }
