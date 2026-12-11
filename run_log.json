@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-06T17:32:39",
-      "status": "ok",
-      "video_id": "uzeFPWwfOt0",
-      "title": "Elbisesi çok mu kısa? Şok an! #hayalköseoğlunun #shorts #gal"
-    },
-    {
       "ts": "2026-12-06T19:44:20",
       "status": "ok",
       "video_id": "pIWgFLsAwG4",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "WfYzLRe_MvU",
       "title": "İrem Derici'nin fotoğrafı çıktı! Kim bu? #i̇remdericinin #shorts #eski"
+    },
+    {
+      "ts": "2026-12-11T02:08:06",
+      "status": "ok",
+      "video_id": "dDFrTrcGRDk",
+      "title": "Anya Taylor‑Joy Dune galas uzaydan mı?#anyataylorjoydandune #shorts"
     }
   ]
 }
