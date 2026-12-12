@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-07T22:14:47",
-      "status": "ok",
-      "video_id": "4BwILIk7ExI",
-      "title": "Gündem olan olay! Detaylar burada #shorts"
-    },
-    {
       "ts": "2026-12-08T01:00:55",
       "status": "ok",
       "video_id": "Q4lmyPs7UGs",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "yUqCBhbbNJM",
       "title": "Hande Subaşı Romada evlendi! Balayı nerede? #shorts #handesubaşıromada"
+    },
+    {
+      "ts": "2026-12-12T01:59:12",
+      "status": "ok",
+      "video_id": "jkt4z7Brrik",
+      "title": "İbo torununa elini öptürürken ne dedi? #i̇brahimtatlısesin #shorts"
     }
   ]
 }
