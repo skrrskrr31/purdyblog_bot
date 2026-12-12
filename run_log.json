@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-08T04:02:48",
-      "status": "ok",
-      "video_id": "zyUVT3SJ0KA",
-      "title": "Açelya Akkoyun ağabeyine ne sakladı? #shorts #açelyaakkoyunun"
-    },
-    {
       "ts": "2026-12-08T06:02:42",
       "status": "ok",
       "video_id": "otg-8kifq8E",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "jZRm8t5tOG8",
       "title": "Met Gala korsesi iz bıraktı! Nedenini öğren? #shorts #kimkardashianın"
+    },
+    {
+      "ts": "2026-12-12T07:26:39",
+      "status": "ok",
+      "video_id": "PFhWAQGac7c",
+      "title": "Çağla Şıkel'in Pilates'te gizli hareketi?#shorts #pilates #çağlaşıkel"
     }
   ]
 }
