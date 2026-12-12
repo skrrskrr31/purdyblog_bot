@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-08T01:00:55",
-      "status": "ok",
-      "video_id": "Q4lmyPs7UGs",
-      "title": "Cemre Baysel, Emirhan Topçu neden takibi bıraktı? #cemrebaysel #shorts"
-    },
-    {
       "ts": "2026-12-08T04:02:48",
       "status": "ok",
       "video_id": "zyUVT3SJ0KA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "jkt4z7Brrik",
       "title": "İbo torununa elini öptürürken ne dedi? #i̇brahimtatlısesin #shorts"
+    },
+    {
+      "ts": "2026-12-12T04:52:48",
+      "status": "ok",
+      "video_id": "jZRm8t5tOG8",
+      "title": "Met Gala korsesi iz bıraktı! Nedenini öğren? #shorts #kimkardashianın"
     }
   ]
 }
