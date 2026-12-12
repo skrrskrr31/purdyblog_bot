@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-08T06:02:42",
-      "status": "ok",
-      "video_id": "otg-8kifq8E",
-      "title": "İlker Kaleli, Sıla'yla Ayrılığın Şok Nedeni? #i̇lkerkalelisıla #shorts"
-    },
-    {
       "ts": "2026-12-08T16:28:53",
       "status": "ok",
       "video_id": "qNEukZPI1wM",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "PFhWAQGac7c",
       "title": "Çağla Şıkel'in Pilates'te gizli hareketi?#shorts #pilates #çağlaşıkel"
+    },
+    {
+      "ts": "2026-12-12T09:18:55",
+      "status": "ok",
+      "video_id": "84wxXt-URrw",
+      "title": "Eylül Lize Kandemir yeni partneri kim? #burakdenizle #shorts #nilüfer"
     }
   ]
 }
