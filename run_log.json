@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-09T18:46:33",
-      "status": "ok",
-      "video_id": "fpjPPDr0JUk",
-      "title": "İntikam elbisesi 300k$'a çıktı! Şok mu? #prensesdiananın #shorts #royal"
-    },
-    {
       "ts": "2026-12-09T23:46:35",
       "status": "ok",
       "video_id": "qY1JKnpZHyI",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "kMY38csSWDI",
       "title": "Mina Solak, Nur Yerlitaş taklidiyle ağzı açık mı? #minasolak #shorts"
+    },
+    {
+      "ts": "2026-12-13T19:49:46",
+      "status": "ok",
+      "video_id": "JcqCz4K0rDU",
+      "title": "Mabel Matiz’in teşekkür anı neden kesildi? #mabelmatiz #shorts"
     }
   ]
 }
