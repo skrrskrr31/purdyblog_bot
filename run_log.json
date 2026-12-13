@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-08T22:52:36",
-      "status": "ok",
-      "video_id": "SXdHh-6WEuQ",
-      "title": "Wilma Elles annesinden evden gönderildi! Nasıl? #wilmaellesten #shorts"
-    },
-    {
       "ts": "2026-12-09T01:12:50",
       "status": "ok",
       "video_id": "SCdkK-yv8_c",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "dMQgDGspi_w",
       "title": "Konyalı John Wick Survivor’da ne var? #konyalıjohnwicksurvivor #shorts"
+    },
+    {
+      "ts": "2026-12-13T03:38:02",
+      "status": "ok",
+      "video_id": "Vw7yubJq_Po",
+      "title": "Hande Erçel'in yeni yeğeni Maris kim? Detay! #shorts #handeerçelin"
     }
   ]
 }
