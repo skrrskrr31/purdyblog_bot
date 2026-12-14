@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-10T20:43:51",
-      "status": "ok",
-      "video_id": "WfYzLRe_MvU",
-      "title": "İrem Derici'nin fotoğrafı çıktı! Kim bu? #i̇remdericinin #shorts #eski"
-    },
-    {
       "ts": "2026-12-11T02:08:06",
       "status": "ok",
       "video_id": "dDFrTrcGRDk",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "al1WM7LCL3Y",
       "title": "Yıllardır Sibel Can’ın soyadı ne? Şok! #shorts #yıllardırsibelcan"
+    },
+    {
+      "ts": "2026-12-14T22:14:05",
+      "status": "ok",
+      "video_id": "jz9Wry5NmR8",
+      "title": "Murat Boz sahnede sırtını döndü… Ne yaptı? #shorts #MuratBoz #konser"
     }
   ]
 }
