@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-10T07:29:26",
-      "status": "ok",
-      "video_id": "PYhnYP2OT-0",
-      "title": "Ajda Pekkan'ın 373 şarkısı neden aniden sessiz? #shorts #ajdapekkanın"
-    },
-    {
       "ts": "2026-12-10T20:43:51",
       "status": "ok",
       "video_id": "WfYzLRe_MvU",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "_hdEVtsI9hA",
       "title": "Gündem olan olay! Detaylar burada #shorts"
+    },
+    {
+      "ts": "2026-12-14T07:35:12",
+      "status": "ok",
+      "video_id": "al1WM7LCL3Y",
+      "title": "Yıllardır Sibel Can’ın soyadı ne? Şok! #shorts #yıllardırsibelcan"
     }
   ]
 }
