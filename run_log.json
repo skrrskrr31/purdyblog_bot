@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-10T05:33:14",
-      "status": "ok",
-      "video_id": "8pm9jOwKNEs",
-      "title": "Erkoç Yaren Dağ’a İddia Attı! Ne oldu? #shorts #kısmetseolurda"
-    },
-    {
       "ts": "2026-12-10T07:29:26",
       "status": "ok",
       "video_id": "PYhnYP2OT-0",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "kvvIUmK_48A",
       "title": "Şok eden gelişme! Ne olduğunu görün #shorts"
+    },
+    {
+      "ts": "2026-12-14T05:29:19",
+      "status": "ok",
+      "video_id": "_hdEVtsI9hA",
+      "title": "Gündem olan olay! Detaylar burada #shorts"
     }
   ]
 }
