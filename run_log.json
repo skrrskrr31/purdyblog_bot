@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-11T09:04:00",
-      "status": "ok",
-      "video_id": "rhpHmoKoY_s",
-      "title": "İdo Tatlıses 26 bin TL'lik gaz faturasına ne dedi? #i̇dotatlıses #shorts"
-    },
-    {
       "ts": "2026-12-11T21:51:07",
       "status": "ok",
       "video_id": "yUqCBhbbNJM",
@@ -119,6 +113,12 @@
       "ts": "2026-12-15T11:54:41",
       "status": "error",
       "error": "YouTube upload failed"
+    },
+    {
+      "ts": "2026-12-15T13:48:35",
+      "status": "ok",
+      "video_id": "zkK5AExCs5c",
+      "title": "Anne olmanın sırrı ne? Gözyaşlarıyla konuştu #serayseverin #shorts"
     }
   ]
 }
