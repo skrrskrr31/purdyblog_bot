@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-11T02:08:06",
-      "status": "ok",
-      "video_id": "dDFrTrcGRDk",
-      "title": "Anya Taylor‑Joy Dune galas uzaydan mı?#anyataylorjoydandune #shorts"
-    },
-    {
       "ts": "2026-12-11T05:03:10",
       "status": "ok",
       "video_id": "TDggL8yRO2A",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "jz9Wry5NmR8",
       "title": "Murat Boz sahnede sırtını döndü… Ne yaptı? #shorts #MuratBoz #konser"
+    },
+    {
+      "ts": "2026-12-15T05:49:26",
+      "status": "ok",
+      "video_id": "nq00lUCMPS0",
+      "title": "Alya&Berk'in asansör aşkı ne saklıyor? #shorts #uzakşehirinalyasından"
     }
   ]
 }
