@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-11T07:30:27",
-      "status": "ok",
-      "video_id": "XrAC9bjTDUY",
-      "title": "Cinayet öncesi mesajlar silindi! Neden? #kubilaykaankundakçının #shorts"
-    },
-    {
       "ts": "2026-12-11T09:04:00",
       "status": "ok",
       "video_id": "rhpHmoKoY_s",
@@ -120,6 +114,11 @@
       "status": "ok",
       "video_id": "DininvGWGDg",
       "title": "Bülent Ersoy'un Abant'ta buluşması neydi? #bülentersoy #shorts #Abant"
+    },
+    {
+      "ts": "2026-12-15T11:54:41",
+      "status": "error",
+      "error": "YouTube upload failed"
     }
   ]
 }
