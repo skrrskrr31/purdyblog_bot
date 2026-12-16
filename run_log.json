@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-11T21:51:07",
-      "status": "ok",
-      "video_id": "yUqCBhbbNJM",
-      "title": "Hande Subaşı Romada evlendi! Balayı nerede? #shorts #handesubaşıromada"
-    },
-    {
       "ts": "2026-12-12T01:59:12",
       "status": "ok",
       "video_id": "jkt4z7Brrik",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "zkK5AExCs5c",
       "title": "Anne olmanın sırrı ne? Gözyaşlarıyla konuştu #serayseverin #shorts"
+    },
+    {
+      "ts": "2026-12-16T00:59:45",
+      "status": "ok",
+      "video_id": "sPAqnUlm9Yg",
+      "title": "İlker Aksum ücret indirimi reddetti, niye vuruldu?#i̇lkeraksum #shorts"
     }
   ]
 }
