@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-12T07:26:39",
-      "status": "ok",
-      "video_id": "PFhWAQGac7c",
-      "title": "Çağla Şıkel'in Pilates'te gizli hareketi?#shorts #pilates #çağlaşıkel"
-    },
-    {
       "ts": "2026-12-12T09:18:55",
       "status": "ok",
       "video_id": "84wxXt-URrw",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "3OdruST59RI",
       "title": "Yunus Bülbül'ün pembe evini gördünüz mü? #yunusbülbül #shorts #pembe"
+    },
+    {
+      "ts": "2026-12-16T07:19:09",
+      "status": "ok",
+      "video_id": "VKibqpKPS80",
+      "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
     }
   ]
 }
