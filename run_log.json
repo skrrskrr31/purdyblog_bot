@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-12T01:59:12",
-      "status": "ok",
-      "video_id": "jkt4z7Brrik",
-      "title": "İbo torununa elini öptürürken ne dedi? #i̇brahimtatlısesin #shorts"
-    },
-    {
       "ts": "2026-12-12T04:52:48",
       "status": "ok",
       "video_id": "jZRm8t5tOG8",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "sPAqnUlm9Yg",
       "title": "İlker Aksum ücret indirimi reddetti, niye vuruldu?#i̇lkeraksum #shorts"
+    },
+    {
+      "ts": "2026-12-16T03:59:45",
+      "status": "ok",
+      "video_id": "wpmP1WLhY50",
+      "title": "Organize'nin tutuklanma sebebi klipte mi? #shorts #rapçiorganize"
     }
   ]
 }
