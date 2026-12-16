@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-12T20:33:15",
-      "status": "ok",
-      "video_id": "zr5Zm9hvZ04",
-      "title": "Bağcan, Koç'a 'Türkiye'nin medarıiftiharısınız' dedi! #rahmikoç #shorts"
-    },
-    {
       "ts": "2026-12-13T00:42:56",
       "status": "ok",
       "video_id": "dMQgDGspi_w",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "Rg97MP-Wa8g",
       "title": "Ivana Sert, Haluk Bilginer'in sözüne ne dedi? #halukbilginerin #shorts"
+    },
+    {
+      "ts": "2026-12-16T15:53:47",
+      "status": "ok",
+      "video_id": "9mTV6h0__C4",
+      "title": "Deli Hikmet gözaltı! Neden? #delihikmetin #shorts #Kurtlar"
     }
   ]
 }
