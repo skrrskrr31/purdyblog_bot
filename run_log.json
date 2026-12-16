@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-12T09:18:55",
-      "status": "ok",
-      "video_id": "84wxXt-URrw",
-      "title": "Eylül Lize Kandemir yeni partneri kim? #burakdenizle #shorts #nilüfer"
-    },
-    {
       "ts": "2026-12-12T20:33:15",
       "status": "ok",
       "video_id": "zr5Zm9hvZ04",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "VKibqpKPS80",
       "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
+    },
+    {
+      "ts": "2026-12-16T08:26:14",
+      "status": "ok",
+      "video_id": "Rg97MP-Wa8g",
+      "title": "Ivana Sert, Haluk Bilginer'in sözüne ne dedi? #halukbilginerin #shorts"
     }
   ]
 }
