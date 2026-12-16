@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-12T04:52:48",
-      "status": "ok",
-      "video_id": "jZRm8t5tOG8",
-      "title": "Met Gala korsesi iz bıraktı! Nedenini öğren? #shorts #kimkardashianın"
-    },
-    {
       "ts": "2026-12-12T07:26:39",
       "status": "ok",
       "video_id": "PFhWAQGac7c",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "wpmP1WLhY50",
       "title": "Organize'nin tutuklanma sebebi klipte mi? #shorts #rapçiorganize"
+    },
+    {
+      "ts": "2026-12-16T05:26:24",
+      "status": "ok",
+      "video_id": "3OdruST59RI",
+      "title": "Yunus Bülbül'ün pembe evini gördünüz mü? #yunusbülbül #shorts #pembe"
     }
   ]
 }
