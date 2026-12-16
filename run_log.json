@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-13T05:51:36",
-      "status": "ok",
-      "video_id": "9_8kESKL9VQ",
-      "title": "Caner Yıldırım bebek itirafını neden gizledi? #shorts #gamzeerçelin"
-    },
-    {
       "ts": "2026-12-13T07:27:08",
       "status": "ok",
       "video_id": "kMY38csSWDI",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "R4rQsFYQ9oI",
       "title": "Busy Philipps neden boşanmadı? 5 yıl ayrı ama korku! #shorts #marc"
+    },
+    {
+      "ts": "2026-12-16T22:31:30",
+      "status": "ok",
+      "video_id": "D7nM2zUR5E4",
+      "title": "Beste Kökdemir: Özgürlük Anlaşması Nedir? #bestekökdemirden #shorts"
     }
   ]
 }
