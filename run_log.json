@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-13T19:49:46",
-      "status": "ok",
-      "video_id": "JcqCz4K0rDU",
-      "title": "Mabel Matiz’in teşekkür anı neden kesildi? #mabelmatiz #shorts"
-    },
-    {
       "ts": "2026-12-14T00:17:40",
       "status": "ok",
       "video_id": "5WdO9ZJMeic",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "HomH6nLKCk4",
       "title": "Serkan Keskin Tuzlu Kahve'ye girdi! Nasıl oldu? #tuzlukahveye #shorts"
+    },
+    {
+      "ts": "2026-12-17T11:32:38",
+      "status": "ok",
+      "video_id": "7ZrjK_0XmAQ",
+      "title": "Nazlıyı kim keşfetti? #shorts #selenanınnazlısıdilarakurtulmuşun #gerçek"
     }
   ]
 }
