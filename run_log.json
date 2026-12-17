@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-14T02:59:38",
-      "status": "ok",
-      "video_id": "kvvIUmK_48A",
-      "title": "Şok eden gelişme! Ne olduğunu görün #shorts"
-    },
-    {
       "ts": "2026-12-14T05:29:19",
       "status": "ok",
       "video_id": "_hdEVtsI9hA",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "TR1fH-hRsE8",
       "title": "Enis Arıkan ayrıldı mı? Pelin Karahan şokta! #shorts #tuzlukahvedeki"
+    },
+    {
+      "ts": "2026-12-17T17:28:52",
+      "status": "ok",
+      "video_id": "4gY4Turh-sY",
+      "title": "Ali Rıza Bey maaş ne? #shorts #yaprakdökümününalirızabeyihalilergünden"
     }
   ]
 }
