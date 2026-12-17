@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-14T05:29:19",
-      "status": "ok",
-      "video_id": "_hdEVtsI9hA",
-      "title": "Gündem olan olay! Detaylar burada #shorts"
-    },
-    {
       "ts": "2026-12-14T07:35:12",
       "status": "ok",
       "video_id": "al1WM7LCL3Y",
@@ -119,6 +113,11 @@
       "status": "ok",
       "video_id": "4gY4Turh-sY",
       "title": "Ali Rıza Bey maaş ne? #shorts #yaprakdökümününalirızabeyihalilergünden"
+    },
+    {
+      "ts": "2026-12-17T19:34:13",
+      "status": "error",
+      "error": "YouTube upload failed"
     }
   ]
 }
