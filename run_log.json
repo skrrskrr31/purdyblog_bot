@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-14T00:17:40",
-      "status": "ok",
-      "video_id": "5WdO9ZJMeic",
-      "title": "Bodrum'da 127 Milyon TL'lik düğün! Nasıl mümkün? #shorts #Bodrum"
-    },
-    {
       "ts": "2026-12-14T02:59:38",
       "status": "ok",
       "video_id": "kvvIUmK_48A",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "7ZrjK_0XmAQ",
       "title": "Nazlıyı kim keşfetti? #shorts #selenanınnazlısıdilarakurtulmuşun #gerçek"
+    },
+    {
+      "ts": "2026-12-17T15:28:54",
+      "status": "ok",
+      "video_id": "TR1fH-hRsE8",
+      "title": "Enis Arıkan ayrıldı mı? Pelin Karahan şokta! #shorts #tuzlukahvedeki"
     }
   ]
 }
