@@ -2,11 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-15T11:54:41",
-      "status": "error",
-      "error": "YouTube upload failed"
-    },
-    {
       "ts": "2026-12-15T13:48:35",
       "status": "ok",
       "video_id": "zkK5AExCs5c",
@@ -118,6 +113,12 @@
       "status": "ok",
       "video_id": "V67nGgh2J2o",
       "title": "Toynak ayakkabı sırra mı dönüştü? Ünlüler şaşkın! #shorts #moda"
+    },
+    {
+      "ts": "2026-12-18T19:33:56",
+      "status": "ok",
+      "video_id": "QUre7iXSH-8",
+      "title": "Buse Varol neden ayrılıyor? Demet Akalın şaşkın! #shorts #gelinevinde"
     }
   ]
 }
