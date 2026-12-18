@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-15T13:48:35",
-      "status": "ok",
-      "video_id": "zkK5AExCs5c",
-      "title": "Anne olmanın sırrı ne? Gözyaşlarıyla konuştu #serayseverin #shorts"
-    },
-    {
       "ts": "2026-12-16T00:59:45",
       "status": "ok",
       "video_id": "sPAqnUlm9Yg",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "QUre7iXSH-8",
       "title": "Buse Varol neden ayrılıyor? Demet Akalın şaşkın! #shorts #gelinevinde"
+    },
+    {
+      "ts": "2026-12-18T21:46:37",
+      "status": "ok",
+      "video_id": "fz6KlSDuya4",
+      "title": "Demet Akalın’ın ‘Alemde Teksin’ sürprizi ne? #demetakalından #shorts"
     }
   ]
 }
