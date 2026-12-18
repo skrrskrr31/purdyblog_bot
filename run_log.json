@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-14T22:14:05",
-      "status": "ok",
-      "video_id": "jz9Wry5NmR8",
-      "title": "Murat Boz sahnede sırtını döndü… Ne yaptı? #shorts #MuratBoz #konser"
-    },
-    {
       "ts": "2026-12-15T05:49:26",
       "status": "ok",
       "video_id": "nq00lUCMPS0",
@@ -118,6 +112,12 @@
       "status": "ok",
       "video_id": "0hKme1BVGyg",
       "title": "Esin Çepni: Eski eşi her gün gelip duruyor mu? #esinçepni #shorts"
+    },
+    {
+      "ts": "2026-12-18T11:05:15",
+      "status": "ok",
+      "video_id": "N4pEW0LHgCg",
+      "title": "Enis Arıkan'ın kalma taktiği neden boşa gitti? #enisarıkanın #shorts"
     }
   ]
 }
