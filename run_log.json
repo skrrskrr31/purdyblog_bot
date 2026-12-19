@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-16T05:26:24",
-      "status": "ok",
-      "video_id": "3OdruST59RI",
-      "title": "Yunus Bülbül'ün pembe evini gördünüz mü? #yunusbülbül #shorts #pembe"
-    },
-    {
       "ts": "2026-12-16T07:19:09",
       "status": "ok",
       "video_id": "VKibqpKPS80",
@@ -118,6 +112,12 @@
       "ts": "2026-12-19T14:47:29",
       "status": "ok",
       "video_id": "0ZaLattBrIw",
+      "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
+    },
+    {
+      "ts": "2026-12-19T16:19:35",
+      "status": "ok",
+      "video_id": "Ya5VyoP-WZ0",
       "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
     }
   ]
