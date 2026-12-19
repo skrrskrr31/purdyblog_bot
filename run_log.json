@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-16T00:59:45",
-      "status": "ok",
-      "video_id": "sPAqnUlm9Yg",
-      "title": "İlker Aksum ücret indirimi reddetti, niye vuruldu?#i̇lkeraksum #shorts"
-    },
-    {
       "ts": "2026-12-16T03:59:45",
       "status": "ok",
       "video_id": "wpmP1WLhY50",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "fz6KlSDuya4",
       "title": "Demet Akalın’ın ‘Alemde Teksin’ sürprizi ne? #demetakalından #shorts"
+    },
+    {
+      "ts": "2026-12-19T10:34:53",
+      "status": "ok",
+      "video_id": "5oAhUQ_Gzu8",
+      "title": "Belgin neden veda etti? Gizli hastalık! #kızılcıkşerbetinde #shorts"
     }
   ]
 }
