@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-16T03:59:45",
-      "status": "ok",
-      "video_id": "wpmP1WLhY50",
-      "title": "Organize'nin tutuklanma sebebi klipte mi? #shorts #rapçiorganize"
-    },
-    {
       "ts": "2026-12-16T05:26:24",
       "status": "ok",
       "video_id": "3OdruST59RI",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "5oAhUQ_Gzu8",
       "title": "Belgin neden veda etti? Gizli hastalık! #kızılcıkşerbetinde #shorts"
+    },
+    {
+      "ts": "2026-12-19T14:47:29",
+      "status": "ok",
+      "video_id": "0ZaLattBrIw",
+      "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
     }
   ]
 }
