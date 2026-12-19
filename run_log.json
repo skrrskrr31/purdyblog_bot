@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-16T07:19:09",
-      "status": "ok",
-      "video_id": "VKibqpKPS80",
-      "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
-    },
-    {
       "ts": "2026-12-16T08:26:14",
       "status": "ok",
       "video_id": "Rg97MP-Wa8g",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "Ya5VyoP-WZ0",
       "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
+    },
+    {
+      "ts": "2026-12-19T19:01:22",
+      "status": "ok",
+      "video_id": "Fhog6axMs04",
+      "title": "68'de Şaron Stone’un 35'lik aşkı nasıl oldu? #shorts #SharonStone"
     }
   ]
 }
