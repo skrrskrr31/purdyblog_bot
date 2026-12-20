@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-16T15:53:47",
-      "status": "ok",
-      "video_id": "9mTV6h0__C4",
-      "title": "Deli Hikmet gözaltı! Neden? #delihikmetin #shorts #Kurtlar"
-    },
-    {
       "ts": "2026-12-16T19:13:24",
       "status": "ok",
       "video_id": "2-UjapYpWB4",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "23wHZSVCNC8",
       "title": "Kıvanç 4 M TL'lik motosikletle ne kutladı? #kıvan"
+    },
+    {
+      "ts": "2026-12-20T10:41:50",
+      "status": "ok",
+      "video_id": "-Viw-SzviHA",
+      "title": "Nihat nasıl değişti? #shorts #aşkımemnununnihatıydıyıllari̇lkerkızmazı"
     }
   ]
 }
