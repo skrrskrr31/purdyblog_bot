@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-16T20:39:08",
-      "status": "ok",
-      "video_id": "R4rQsFYQ9oI",
-      "title": "Busy Philipps neden boşanmadı? 5 yıl ayrı ama korku! #shorts #marc"
-    },
-    {
       "ts": "2026-12-16T22:31:30",
       "status": "ok",
       "video_id": "D7nM2zUR5E4",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "1sdOqDFhhSk",
       "title": "Kurtlar Vadisinin Mamoşu sahneyi izledi #shorts #kurtlarvadisininmamoşu"
+    },
+    {
+      "ts": "2026-12-20T16:34:59",
+      "status": "ok",
+      "video_id": "0ldyfJHOx9o",
+      "title": "Şok eden gelişme! Ne olduğunu görün #shorts"
     }
   ]
 }
