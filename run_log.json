@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-16T22:31:30",
-      "status": "ok",
-      "video_id": "D7nM2zUR5E4",
-      "title": "Beste Kökdemir: Özgürlük Anlaşması Nedir? #bestekökdemirden #shorts"
-    },
-    {
       "ts": "2026-12-16T23:54:43",
       "status": "ok",
       "video_id": "HomH6nLKCk4",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "0ldyfJHOx9o",
       "title": "Şok eden gelişme! Ne olduğunu görün #shorts"
+    },
+    {
+      "ts": "2026-12-20T19:07:48",
+      "status": "ok",
+      "video_id": "cRji3GDr974",
+      "title": "Yakışıklı Mısırcı’nın “kocası” mı? Vinogradova gerçeği açıkladı! #shorts #yakışı"
     }
   ]
 }
