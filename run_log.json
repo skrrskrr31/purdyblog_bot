@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-16T23:54:43",
-      "status": "ok",
-      "video_id": "HomH6nLKCk4",
-      "title": "Serkan Keskin Tuzlu Kahve'ye girdi! Nasıl oldu? #tuzlukahveye #shorts"
-    },
-    {
       "ts": "2026-12-17T11:32:38",
       "status": "ok",
       "video_id": "7ZrjK_0XmAQ",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "cRji3GDr974",
       "title": "Yakışıklı Mısırcı’nın “kocası” mı? Vinogradova gerçeği açıkladı! #shorts #yakışı"
+    },
+    {
+      "ts": "2026-12-20T21:21:32",
+      "status": "ok",
+      "video_id": "rOSGEgO70ng",
+      "title": "200 bin TL'lik Fetih: İstanbul kaç gün kuşatıldı? #tllikfetih #shorts"
     }
   ]
 }
