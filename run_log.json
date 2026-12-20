@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-16T19:13:24",
-      "status": "ok",
-      "video_id": "2-UjapYpWB4",
-      "title": "Serra Pirinç'in yıl sonu kazası neydi? #serrapirinç #shorts #kaza"
-    },
-    {
       "ts": "2026-12-16T20:39:08",
       "status": "ok",
       "video_id": "R4rQsFYQ9oI",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "-Viw-SzviHA",
       "title": "Nihat nasıl değişti? #shorts #aşkımemnununnihatıydıyıllari̇lkerkızmazı"
+    },
+    {
+      "ts": "2026-12-20T14:56:58",
+      "status": "ok",
+      "video_id": "1sdOqDFhhSk",
+      "title": "Kurtlar Vadisinin Mamoşu sahneyi izledi #shorts #kurtlarvadisininmamoşu"
     }
   ]
 }
