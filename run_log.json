@@ -2,11 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-17T19:34:13",
-      "status": "error",
-      "error": "YouTube upload failed"
-    },
-    {
       "ts": "2026-12-17T21:56:03",
       "status": "ok",
       "video_id": "0hKme1BVGyg",
@@ -119,6 +114,12 @@
       "status": "ok",
       "video_id": "FaegNJc0cwg",
       "title": "Canlı yayında gözaltı! Demet ağladı #mügeanlıda #shorts #gerçek"
+    },
+    {
+      "ts": "2026-12-21T22:26:11",
+      "status": "ok",
+      "video_id": "GSRbEswEHXU",
+      "title": "Nesrin, İrem Derici'nin AI şakasına yanıt verdi! #i̇remderici #shorts"
     }
   ]
 }
