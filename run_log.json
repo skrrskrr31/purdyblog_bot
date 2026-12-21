@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-17T15:28:54",
-      "status": "ok",
-      "video_id": "TR1fH-hRsE8",
-      "title": "Enis Arıkan ayrıldı mı? Pelin Karahan şokta! #shorts #tuzlukahvedeki"
-    },
-    {
       "ts": "2026-12-17T17:28:52",
       "status": "ok",
       "video_id": "4gY4Turh-sY",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "znPEV4HCi-Q",
       "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
+    },
+    {
+      "ts": "2026-12-21T18:20:49",
+      "status": "ok",
+      "video_id": "pzlD47m97y0",
+      "title": "Esra Dermancıoğlu hâlâ ona aşık mı? #shorts #esradermancıoğlunun"
     }
   ]
 }
