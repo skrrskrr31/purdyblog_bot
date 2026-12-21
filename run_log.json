@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-17T11:32:38",
-      "status": "ok",
-      "video_id": "7ZrjK_0XmAQ",
-      "title": "Nazlıyı kim keşfetti? #shorts #selenanınnazlısıdilarakurtulmuşun #gerçek"
-    },
-    {
       "ts": "2026-12-17T15:28:54",
       "status": "ok",
       "video_id": "TR1fH-hRsE8",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "rOSGEgO70ng",
       "title": "200 bin TL'lik Fetih: İstanbul kaç gün kuşatıldı? #tllikfetih #shorts"
+    },
+    {
+      "ts": "2026-12-21T12:49:37",
+      "status": "ok",
+      "video_id": "znPEV4HCi-Q",
+      "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
     }
   ]
 }
