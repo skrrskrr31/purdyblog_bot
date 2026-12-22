@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-18T11:05:15",
-      "status": "ok",
-      "video_id": "N4pEW0LHgCg",
-      "title": "Enis Arıkan'ın kalma taktiği neden boşa gitti? #enisarıkanın #shorts"
-    },
-    {
       "ts": "2026-12-18T15:28:50",
       "status": "ok",
       "video_id": "3no1733xwNw",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "FZR6KSgRfxM",
       "title": "Evlilik sırrı Fenerbahçe? Burak Sergen açıkladı! #buraksergen #shorts"
+    },
+    {
+      "ts": "2026-12-22T12:31:15",
+      "status": "ok",
+      "video_id": "Lj2r7_DzD-s",
+      "title": "Şef Somer, Karacabey'de acı biber fabrikası açtı! #shorts #somerşeften"
     }
   ]
 }
