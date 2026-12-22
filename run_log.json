@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-17T21:56:03",
-      "status": "ok",
-      "video_id": "0hKme1BVGyg",
-      "title": "Esin Çepni: Eski eşi her gün gelip duruyor mu? #esinçepni #shorts"
-    },
-    {
       "ts": "2026-12-18T11:05:15",
       "status": "ok",
       "video_id": "N4pEW0LHgCg",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "GSRbEswEHXU",
       "title": "Nesrin, İrem Derici'nin AI şakasına yanıt verdi! #i̇remderici #shorts"
+    },
+    {
+      "ts": "2026-12-22T00:18:21",
+      "status": "ok",
+      "video_id": "FZR6KSgRfxM",
+      "title": "Evlilik sırrı Fenerbahçe? Burak Sergen açıkladı! #buraksergen #shorts"
     }
   ]
 }
