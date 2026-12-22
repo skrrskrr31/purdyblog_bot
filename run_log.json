@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-18T21:46:37",
-      "status": "ok",
-      "video_id": "fz6KlSDuya4",
-      "title": "Demet Akalın’ın ‘Alemde Teksin’ sürprizi ne? #demetakalından #shorts"
-    },
-    {
       "ts": "2026-12-19T10:34:53",
       "status": "ok",
       "video_id": "5oAhUQ_Gzu8",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "ucLiLvbvgAw",
       "title": "Miran babasından uzun! Babanın gölgesinde mi? #berdanmardini #shorts"
+    },
+    {
+      "ts": "2026-12-22T22:53:27",
+      "status": "ok",
+      "video_id": "gUuDA7CVBhw",
+      "title": "Takma saçı düştü, Melis Fis halayla kurtardı? #melisfisin #shorts"
     }
   ]
 }
