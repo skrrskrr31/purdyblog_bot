@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-18T15:28:50",
-      "status": "ok",
-      "video_id": "3no1733xwNw",
-      "title": "Dilan Çiçek Deniz'in dansı yarıda kesildi! #dilançiçekdenizin #shorts"
-    },
-    {
       "ts": "2026-12-18T17:11:27",
       "status": "ok",
       "video_id": "V67nGgh2J2o",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "Lj2r7_DzD-s",
       "title": "Şef Somer, Karacabey'de acı biber fabrikası açtı! #shorts #somerşeften"
+    },
+    {
+      "ts": "2026-12-22T16:18:17",
+      "status": "ok",
+      "video_id": "SzQAOOt-K5g",
+      "title": "Merve Dizdar'ın uykusuz geceleri neden komik? #mervedizdardan #shorts"
     }
   ]
 }
