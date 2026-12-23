@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-19T19:01:22",
-      "status": "ok",
-      "video_id": "Fhog6axMs04",
-      "title": "68'de Şaron Stone’un 35'lik aşkı nasıl oldu? #shorts #SharonStone"
-    },
-    {
       "ts": "2026-12-19T21:04:36",
       "status": "ok",
       "video_id": "23wHZSVCNC8",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "bwHyepjYCuk",
       "title": "Gamze Özçelik'in kıyafeti neden tepki çekti? #gamzeözçelik #shorts"
+    },
+    {
+      "ts": "2026-12-23T20:29:27",
+      "status": "ok",
+      "video_id": "r2l0R92pzac",
+      "title": "Yalçın Özden'in baloncuğu neden tekrar ameliyat? #yalçınözden #shorts"
     }
   ]
 }
