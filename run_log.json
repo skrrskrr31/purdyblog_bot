@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-19T14:47:29",
-      "status": "ok",
-      "video_id": "0ZaLattBrIw",
-      "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
-    },
-    {
       "ts": "2026-12-19T16:19:35",
       "status": "ok",
       "video_id": "Ya5VyoP-WZ0",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "j0z9vCST5K8",
       "title": "Yakışıklı Mısırcı Rus turistin balık dürümüne ne dedi? #shorts #Mısır"
+    },
+    {
+      "ts": "2026-12-23T16:05:31",
+      "status": "ok",
+      "video_id": "vKdUiZ1C-Cc",
+      "title": "Serkan Keskin annesinin rolünü oynayacak! Nasıl? #binnurkayanın #shorts"
     }
   ]
 }
