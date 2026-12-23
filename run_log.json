@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-19T10:34:53",
-      "status": "ok",
-      "video_id": "5oAhUQ_Gzu8",
-      "title": "Belgin neden veda etti? Gizli hastalık! #kızılcıkşerbetinde #shorts"
-    },
-    {
       "ts": "2026-12-19T14:47:29",
       "status": "ok",
       "video_id": "0ZaLattBrIw",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "gUuDA7CVBhw",
       "title": "Takma saçı düştü, Melis Fis halayla kurtardı? #melisfisin #shorts"
+    },
+    {
+      "ts": "2026-12-23T12:06:16",
+      "status": "ok",
+      "video_id": "j0z9vCST5K8",
+      "title": "Yakışıklı Mısırcı Rus turistin balık dürümüne ne dedi? #shorts #Mısır"
     }
   ]
 }
