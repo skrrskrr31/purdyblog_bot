@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-19T16:19:35",
-      "status": "ok",
-      "video_id": "Ya5VyoP-WZ0",
-      "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
-    },
-    {
       "ts": "2026-12-19T19:01:22",
       "status": "ok",
       "video_id": "Fhog6axMs04",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "vKdUiZ1C-Cc",
       "title": "Serkan Keskin annesinin rolünü oynayacak! Nasıl? #binnurkayanın #shorts"
+    },
+    {
+      "ts": "2026-12-23T18:28:51",
+      "status": "ok",
+      "video_id": "bwHyepjYCuk",
+      "title": "Gamze Özçelik'in kıyafeti neden tepki çekti? #gamzeözçelik #shorts"
     }
   ]
 }
