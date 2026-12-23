@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-19T21:04:36",
-      "status": "ok",
-      "video_id": "23wHZSVCNC8",
-      "title": "Kıvanç 4 M TL'lik motosikletle ne kutladı? #kıvan"
-    },
-    {
       "ts": "2026-12-20T10:41:50",
       "status": "ok",
       "video_id": "-Viw-SzviHA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "r2l0R92pzac",
       "title": "Yalçın Özden'in baloncuğu neden tekrar ameliyat? #yalçınözden #shorts"
+    },
+    {
+      "ts": "2026-12-23T22:45:32",
+      "status": "ok",
+      "video_id": "PbgSm7wJSlU",
+      "title": "Seda Bakan ilaç firmasında çalıştı! Şok mu? #sedabakanın #shorts"
     }
   ]
 }
