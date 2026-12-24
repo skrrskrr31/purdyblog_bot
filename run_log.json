@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-20T19:07:48",
-      "status": "ok",
-      "video_id": "cRji3GDr974",
-      "title": "Yakışıklı Mısırcı’nın “kocası” mı? Vinogradova gerçeği açıkladı! #shorts #yakışı"
-    },
-    {
       "ts": "2026-12-20T21:21:32",
       "status": "ok",
       "video_id": "rOSGEgO70ng",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "b151IOmkekU",
       "title": "Dizi sahnesi Sedat Peker'e gönderme yaptı mı? #shorts #sedatpekeri"
+    },
+    {
+      "ts": "2026-12-24T20:29:57",
+      "status": "ok",
+      "video_id": "qalvQSxFMOQ",
+      "title": "Nesrin Cavadzade nikah fotoğrafını sildi? #nesrincavadzadeden #shorts"
     }
   ]
 }
