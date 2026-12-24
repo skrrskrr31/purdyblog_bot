@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-20T10:41:50",
-      "status": "ok",
-      "video_id": "-Viw-SzviHA",
-      "title": "Nihat nasıl değişti? #shorts #aşkımemnununnihatıydıyıllari̇lkerkızmazı"
-    },
-    {
       "ts": "2026-12-20T14:56:58",
       "status": "ok",
       "video_id": "1sdOqDFhhSk",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "PbgSm7wJSlU",
       "title": "Seda Bakan ilaç firmasında çalıştı! Şok mu? #sedabakanın #shorts"
+    },
+    {
+      "ts": "2026-12-24T12:15:38",
+      "status": "ok",
+      "video_id": "JRd1eKLGfEs",
+      "title": "103 milyon villa iddiası? Hande Erçel yanıtladı #handeerçelden #shorts"
     }
   ]
 }
