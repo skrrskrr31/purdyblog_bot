@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-20T14:56:58",
-      "status": "ok",
-      "video_id": "1sdOqDFhhSk",
-      "title": "Kurtlar Vadisinin Mamoşu sahneyi izledi #shorts #kurtlarvadisininmamoşu"
-    },
-    {
       "ts": "2026-12-20T16:34:59",
       "status": "ok",
       "video_id": "0ldyfJHOx9o",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "JRd1eKLGfEs",
       "title": "103 milyon villa iddiası? Hande Erçel yanıtladı #handeerçelden #shorts"
+    },
+    {
+      "ts": "2026-12-24T15:59:51",
+      "status": "ok",
+      "video_id": "J7yeEHKrL7o",
+      "title": "Sevdiğim Sensin neden bitiyor? Hayranlar sinirli! #shorts #TV"
     }
   ]
 }
