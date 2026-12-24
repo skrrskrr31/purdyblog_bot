@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-20T16:34:59",
-      "status": "ok",
-      "video_id": "0ldyfJHOx9o",
-      "title": "Şok eden gelişme! Ne olduğunu görün #shorts"
-    },
-    {
       "ts": "2026-12-20T19:07:48",
       "status": "ok",
       "video_id": "cRji3GDr974",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "J7yeEHKrL7o",
       "title": "Sevdiğim Sensin neden bitiyor? Hayranlar sinirli! #shorts #TV"
+    },
+    {
+      "ts": "2026-12-24T18:07:37",
+      "status": "ok",
+      "video_id": "b151IOmkekU",
+      "title": "Dizi sahnesi Sedat Peker'e gönderme yaptı mı? #shorts #sedatpekeri"
     }
   ]
 }
