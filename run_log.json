@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-21T22:26:11",
-      "status": "ok",
-      "video_id": "GSRbEswEHXU",
-      "title": "Nesrin, İrem Derici'nin AI şakasına yanıt verdi! #i̇remderici #shorts"
-    },
-    {
       "ts": "2026-12-22T00:18:21",
       "status": "ok",
       "video_id": "FZR6KSgRfxM",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "1kO5J05tYV0",
       "title": "Bihter mi Hürrem mi? Aynı oyuncuya iki teklif! #hürremsultan #shorts"
+    },
+    {
+      "ts": "2026-12-25T20:26:54",
+      "status": "ok",
+      "video_id": "I2bMPLwWmdc",
+      "title": "550 bin lira tuzak! Seher'in aşkı nasıl bitti? #shorts #dolandırıcı"
     }
   ]
 }
