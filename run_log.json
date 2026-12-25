@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-21T20:38:41",
-      "status": "ok",
-      "video_id": "FaegNJc0cwg",
-      "title": "Canlı yayında gözaltı! Demet ağladı #mügeanlıda #shorts #gerçek"
-    },
-    {
       "ts": "2026-12-21T22:26:11",
       "status": "ok",
       "video_id": "GSRbEswEHXU",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "rU2LQK1H5jo",
       "title": "Future'ın eski sevgilisi şok iddiaları! Gerçek ne? #shorts #rap"
+    },
+    {
+      "ts": "2026-12-25T18:08:53",
+      "status": "ok",
+      "video_id": "1kO5J05tYV0",
+      "title": "Bihter mi Hürrem mi? Aynı oyuncuya iki teklif! #hürremsultan #shorts"
     }
   ]
 }
