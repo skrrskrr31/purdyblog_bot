@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-22T00:18:21",
-      "status": "ok",
-      "video_id": "FZR6KSgRfxM",
-      "title": "Evlilik sırrı Fenerbahçe? Burak Sergen açıkladı! #buraksergen #shorts"
-    },
-    {
       "ts": "2026-12-22T12:31:15",
       "status": "ok",
       "video_id": "Lj2r7_DzD-s",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "I2bMPLwWmdc",
       "title": "550 bin lira tuzak! Seher'in aşkı nasıl bitti? #shorts #dolandırıcı"
+    },
+    {
+      "ts": "2026-12-25T22:39:42",
+      "status": "ok",
+      "video_id": "EYzt3PzNI_c",
+      "title": "Seher Göç'ün “define” bahanesi gerçek miydi? #shorts #MügeAnlı"
     }
   ]
 }
