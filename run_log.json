@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-22T22:53:27",
-      "status": "ok",
-      "video_id": "gUuDA7CVBhw",
-      "title": "Takma saçı düştü, Melis Fis halayla kurtardı? #melisfisin #shorts"
-    },
-    {
       "ts": "2026-12-23T12:06:16",
       "status": "ok",
       "video_id": "j0z9vCST5K8",
@@ -120,6 +114,11 @@
       "status": "ok",
       "video_id": "aKGGQWWBJeQ",
       "title": "Gülşah Gök sonunda annesine döndü! Neden şimdi? #shorts #GülşahGök"
+    },
+    {
+      "ts": "2026-12-26T21:36:43",
+      "status": "error",
+      "error": "YouTube upload failed"
     }
   ]
 }
