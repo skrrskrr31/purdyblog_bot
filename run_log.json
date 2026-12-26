@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-22T12:31:15",
-      "status": "ok",
-      "video_id": "Lj2r7_DzD-s",
-      "title": "Şef Somer, Karacabey'de acı biber fabrikası açtı! #shorts #somerşeften"
-    },
-    {
       "ts": "2026-12-22T16:18:17",
       "status": "ok",
       "video_id": "SzQAOOt-K5g",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "EYzt3PzNI_c",
       "title": "Seher Göç'ün “define” bahanesi gerçek miydi? #shorts #MügeAnlı"
+    },
+    {
+      "ts": "2026-12-26T11:32:39",
+      "status": "ok",
+      "video_id": "qFupgFWTOJg",
+      "title": "Şok eden gelişme! Ne olduğunu görün #shorts"
     }
   ]
 }
