@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-22T18:34:09",
-      "status": "ok",
-      "video_id": "XMli0UsVHSA",
-      "title": "Yıllardır Alişan'ın gerçek adı ne? #shorts #yıllardıralişan"
-    },
-    {
       "ts": "2026-12-22T20:43:19",
       "status": "ok",
       "video_id": "ucLiLvbvgAw",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "zaka8Evdt2I",
       "title": "Acun Ilıcalı'dan Hadise: Murat'la aşk mı? #shorts #acunilıcalıdanhadise"
+    },
+    {
+      "ts": "2026-12-26T17:11:09",
+      "status": "ok",
+      "video_id": "m7mZ_vOvKrM",
+      "title": "Kıvanç Tatlıtuğ 'Neyini soracaksınız?' #kıvançtatlıtuğdanneyini #shorts"
     }
   ]
 }
