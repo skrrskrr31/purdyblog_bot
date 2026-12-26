@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-22T20:43:19",
-      "status": "ok",
-      "video_id": "ucLiLvbvgAw",
-      "title": "Miran babasından uzun! Babanın gölgesinde mi? #berdanmardini #shorts"
-    },
-    {
       "ts": "2026-12-22T22:53:27",
       "status": "ok",
       "video_id": "gUuDA7CVBhw",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "m7mZ_vOvKrM",
       "title": "Kıvanç Tatlıtuğ 'Neyini soracaksınız?' #kıvançtatlıtuğdanneyini #shorts"
+    },
+    {
+      "ts": "2026-12-26T19:19:04",
+      "status": "ok",
+      "video_id": "aKGGQWWBJeQ",
+      "title": "Gülşah Gök sonunda annesine döndü! Neden şimdi? #shorts #GülşahGök"
     }
   ]
 }
