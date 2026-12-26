@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-22T16:18:17",
-      "status": "ok",
-      "video_id": "SzQAOOt-K5g",
-      "title": "Merve Dizdar'ın uykusuz geceleri neden komik? #mervedizdardan #shorts"
-    },
-    {
       "ts": "2026-12-22T18:34:09",
       "status": "ok",
       "video_id": "XMli0UsVHSA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "qFupgFWTOJg",
       "title": "Şok eden gelişme! Ne olduğunu görün #shorts"
+    },
+    {
+      "ts": "2026-12-26T15:24:24",
+      "status": "ok",
+      "video_id": "zaka8Evdt2I",
+      "title": "Acun Ilıcalı'dan Hadise: Murat'la aşk mı? #shorts #acunilıcalıdanhadise"
     }
   ]
 }
