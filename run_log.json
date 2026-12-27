@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-23T22:45:32",
-      "status": "ok",
-      "video_id": "PbgSm7wJSlU",
-      "title": "Seda Bakan ilaç firmasında çalıştı! Şok mu? #sedabakanın #shorts"
-    },
-    {
       "ts": "2026-12-24T12:15:38",
       "status": "ok",
       "video_id": "JRd1eKLGfEs",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "Csr50gqXgOY",
       "title": "Serdar Ortaç tornada mı çalıştı? Şok gerçek! #serdarortaçın #shorts"
+    },
+    {
+      "ts": "2026-12-27T22:00:55",
+      "status": "ok",
+      "video_id": "ulyYNaeUICc",
+      "title": "Kylie Jenner’ın arabasında Kocaelispor adı? #kyliejennerın #shorts"
     }
   ]
 }
