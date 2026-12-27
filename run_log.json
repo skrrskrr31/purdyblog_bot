@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-23T18:28:51",
-      "status": "ok",
-      "video_id": "bwHyepjYCuk",
-      "title": "Gamze Özçelik'in kıyafeti neden tepki çekti? #gamzeözçelik #shorts"
-    },
-    {
       "ts": "2026-12-23T20:29:27",
       "status": "ok",
       "video_id": "r2l0R92pzac",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "99iCMKyXcDw",
       "title": "Adil Şerif'i tabuta koydu! Neden? #taşacakbudenizdeşerifi #shorts"
+    },
+    {
+      "ts": "2026-12-27T17:39:49",
+      "status": "ok",
+      "video_id": "bnGB24U9Lvg",
+      "title": "Ala Tokel neden konuştu? Şok detay! #shorts #birandamlayılmazın"
     }
   ]
 }
