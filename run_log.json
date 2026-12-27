@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-23T16:05:31",
-      "status": "ok",
-      "video_id": "vKdUiZ1C-Cc",
-      "title": "Serkan Keskin annesinin rolünü oynayacak! Nasıl? #binnurkayanın #shorts"
-    },
-    {
       "ts": "2026-12-23T18:28:51",
       "status": "ok",
       "video_id": "bwHyepjYCuk",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "cUXlIr1gkcg",
       "title": "Tuğba Özay kırmızı boxer dağıttı! Yılbaşı geleneği? #tuğbaözay #shorts"
+    },
+    {
+      "ts": "2026-12-27T15:46:51",
+      "status": "ok",
+      "video_id": "99iCMKyXcDw",
+      "title": "Adil Şerif'i tabuta koydu! Neden? #taşacakbudenizdeşerifi #shorts"
     }
   ]
 }
