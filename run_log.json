@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-23T20:29:27",
-      "status": "ok",
-      "video_id": "r2l0R92pzac",
-      "title": "Yalçın Özden'in baloncuğu neden tekrar ameliyat? #yalçınözden #shorts"
-    },
-    {
       "ts": "2026-12-23T22:45:32",
       "status": "ok",
       "video_id": "PbgSm7wJSlU",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "bnGB24U9Lvg",
       "title": "Ala Tokel neden konuştu? Şok detay! #shorts #birandamlayılmazın"
+    },
+    {
+      "ts": "2026-12-27T19:28:30",
+      "status": "ok",
+      "video_id": "Csr50gqXgOY",
+      "title": "Serdar Ortaç tornada mı çalıştı? Şok gerçek! #serdarortaçın #shorts"
     }
   ]
 }
