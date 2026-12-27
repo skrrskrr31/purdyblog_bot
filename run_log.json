@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-23T12:06:16",
-      "status": "ok",
-      "video_id": "j0z9vCST5K8",
-      "title": "Yakışıklı Mısırcı Rus turistin balık dürümüne ne dedi? #shorts #Mısır"
-    },
-    {
       "ts": "2026-12-23T16:05:31",
       "status": "ok",
       "video_id": "vKdUiZ1C-Cc",
@@ -119,6 +113,12 @@
       "ts": "2026-12-26T21:36:43",
       "status": "error",
       "error": "YouTube upload failed"
+    },
+    {
+      "ts": "2026-12-27T11:40:51",
+      "status": "ok",
+      "video_id": "cUXlIr1gkcg",
+      "title": "Tuğba Özay kırmızı boxer dağıttı! Yılbaşı geleneği? #tuğbaözay #shorts"
     }
   ]
 }
