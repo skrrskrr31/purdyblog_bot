@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-24T15:59:51",
-      "status": "ok",
-      "video_id": "J7yeEHKrL7o",
-      "title": "Sevdiğim Sensin neden bitiyor? Hayranlar sinirli! #shorts #TV"
-    },
-    {
       "ts": "2026-12-24T18:07:37",
       "status": "ok",
       "video_id": "b151IOmkekU",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "c9ACLpMP47Q",
       "title": "Selim Erdoğan yere düştü, başı kanıyor mu? #oyuncuselimerdoğan #shorts"
+    },
+    {
+      "ts": "2026-12-28T19:33:39",
+      "status": "ok",
+      "video_id": "BX5Rfkx7IcY",
+      "title": "Oktay, Hülya'yı aradı: ne dedi? #shorts #oktaykaynarcahülyaavşarı"
     }
   ]
 }
