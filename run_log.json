@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-24T12:15:38",
-      "status": "ok",
-      "video_id": "JRd1eKLGfEs",
-      "title": "103 milyon villa iddiası? Hande Erçel yanıtladı #handeerçelden #shorts"
-    },
-    {
       "ts": "2026-12-24T15:59:51",
       "status": "ok",
       "video_id": "J7yeEHKrL7o",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "ulyYNaeUICc",
       "title": "Kylie Jenner’ın arabasında Kocaelispor adı? #kyliejennerın #shorts"
+    },
+    {
+      "ts": "2026-12-28T14:00:59",
+      "status": "ok",
+      "video_id": "c9ACLpMP47Q",
+      "title": "Selim Erdoğan yere düştü, başı kanıyor mu? #oyuncuselimerdoğan #shorts"
     }
   ]
 }
