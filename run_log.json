@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-24T18:07:37",
-      "status": "ok",
-      "video_id": "b151IOmkekU",
-      "title": "Dizi sahnesi Sedat Peker'e gönderme yaptı mı? #shorts #sedatpekeri"
-    },
-    {
       "ts": "2026-12-24T20:29:57",
       "status": "ok",
       "video_id": "qalvQSxFMOQ",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "BX5Rfkx7IcY",
       "title": "Oktay, Hülya'yı aradı: ne dedi? #shorts #oktaykaynarcahülyaavşarı"
+    },
+    {
+      "ts": "2026-12-28T21:52:04",
+      "status": "ok",
+      "video_id": "0WFwOLiZvQE",
+      "title": "Bülent Ersoy gece 40k TL bahşiş bıraktı mı? #bülentersoy #shorts"
     }
   ]
 }
