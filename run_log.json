@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-25T18:08:53",
-      "status": "ok",
-      "video_id": "1kO5J05tYV0",
-      "title": "Bihter mi Hürrem mi? Aynı oyuncuya iki teklif! #hürremsultan #shorts"
-    },
-    {
       "ts": "2026-12-25T20:26:54",
       "status": "ok",
       "video_id": "I2bMPLwWmdc",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "spil-H1XQ8Y",
       "title": "Mahsun Kırmızıgül'ün 16,5 mln TL'lik yılbaşı ücreti? #shorts #Yılbaşı"
+    },
+    {
+      "ts": "2026-12-29T19:27:42",
+      "status": "ok",
+      "video_id": "Qptx8L42eCA",
+      "title": "Canlı karides ve timsah eti Midyeci Ahmet ne yaptı? #shorts #midyeciahmetten"
     }
   ]
 }
