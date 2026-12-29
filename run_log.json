@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-24T22:39:07",
-      "status": "ok",
-      "video_id": "jJpyuq7DqxY",
-      "title": "Hadise'nin 'Hayır, istemem' cevabı neyi gizliyor? #shorts #Hadise"
-    },
-    {
       "ts": "2026-12-25T12:01:04",
       "status": "ok",
       "video_id": "0L2cpskvygw",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "_vbdDFxMYAo",
       "title": "Hastaneden 11.679₺ çıktı! Şok mu? #testotaylan #shorts"
+    },
+    {
+      "ts": "2026-12-29T01:40:25",
+      "status": "ok",
+      "video_id": "TtRiHXwncI0",
+      "title": "Alper Rende inek dışkısıyla ne yaptı? #shorts #alperrendehindistandaki"
     }
   ]
 }
