@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-25T20:26:54",
-      "status": "ok",
-      "video_id": "I2bMPLwWmdc",
-      "title": "550 bin lira tuzak! Seher'in aşkı nasıl bitti? #shorts #dolandırıcı"
-    },
-    {
       "ts": "2026-12-25T22:39:42",
       "status": "ok",
       "video_id": "EYzt3PzNI_c",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "Qptx8L42eCA",
       "title": "Canlı karides ve timsah eti Midyeci Ahmet ne yaptı? #shorts #midyeciahmetten"
+    },
+    {
+      "ts": "2026-12-29T21:45:52",
+      "status": "ok",
+      "video_id": "QIsmcFleJZ0",
+      "title": "Survivor 2027 gecikti! Acun Ilıcalı şaşkın mı? #shorts #acunilıcalı"
     }
   ]
 }
