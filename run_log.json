@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-25T12:01:04",
-      "status": "ok",
-      "video_id": "0L2cpskvygw",
-      "title": "Nesrin Cavadzade kapattı, eşi açtı? #nesrincavadzade #shorts"
-    },
-    {
       "ts": "2026-12-25T16:03:51",
       "status": "ok",
       "video_id": "rU2LQK1H5jo",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "TtRiHXwncI0",
       "title": "Alper Rende inek dışkısıyla ne yaptı? #shorts #alperrendehindistandaki"
+    },
+    {
+      "ts": "2026-12-29T13:25:24",
+      "status": "ok",
+      "video_id": "y4g6mRm8h7o",
+      "title": "Altın sarısı saçlarıyla Pelin Akil neden şaşırtıyor? #pelinakil #shorts"
     }
   ]
 }
