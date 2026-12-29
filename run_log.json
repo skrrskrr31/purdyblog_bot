@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-25T16:03:51",
-      "status": "ok",
-      "video_id": "rU2LQK1H5jo",
-      "title": "Future'ın eski sevgilisi şok iddiaları! Gerçek ne? #shorts #rap"
-    },
-    {
       "ts": "2026-12-25T18:08:53",
       "status": "ok",
       "video_id": "1kO5J05tYV0",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "y4g6mRm8h7o",
       "title": "Altın sarısı saçlarıyla Pelin Akil neden şaşırtıyor? #pelinakil #shorts"
+    },
+    {
+      "ts": "2026-12-29T16:52:06",
+      "status": "ok",
+      "video_id": "spil-H1XQ8Y",
+      "title": "Mahsun Kırmızıgül'ün 16,5 mln TL'lik yılbaşı ücreti? #shorts #Yılbaşı"
     }
   ]
 }
