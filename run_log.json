@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-26T11:32:39",
-      "status": "ok",
-      "video_id": "qFupgFWTOJg",
-      "title": "Şok eden gelişme! Ne olduğunu görün #shorts"
-    },
-    {
       "ts": "2026-12-26T15:24:24",
       "status": "ok",
       "video_id": "zaka8Evdt2I",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "E0MrUJRBk1o",
       "title": "Gonca Vuslateri korkusunu itiraf etti? #goncavuslaterinden #shorts"
+    },
+    {
+      "ts": "2026-12-30T12:40:56",
+      "status": "ok",
+      "video_id": "UGxuG3j2v-o",
+      "title": "Cemil İpekçi aniden hastaneye neden kaldırıldı? #cemili̇pekçi #shorts"
     }
   ]
 }
