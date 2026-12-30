@@ -2,11 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-26T21:36:43",
-      "status": "error",
-      "error": "YouTube upload failed"
-    },
-    {
       "ts": "2026-12-27T11:40:51",
       "status": "ok",
       "video_id": "cUXlIr1gkcg",
@@ -119,6 +114,12 @@
       "status": "ok",
       "video_id": "h6mIKb7CdKA",
       "title": "Seher'in fantezileri sonrası Ahmet'e 300 bin senet! Nasıl? #shorts #tv"
+    },
+    {
+      "ts": "2026-12-30T23:27:56",
+      "status": "ok",
+      "video_id": "zZGPQ_rr5j4",
+      "title": "Lvbel C5'in yeni saçları ne kadar şaşırtıcı? #lvbelc5 #shorts #rap"
     }
   ]
 }
