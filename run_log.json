@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-26T19:19:04",
-      "status": "ok",
-      "video_id": "aKGGQWWBJeQ",
-      "title": "Gülşah Gök sonunda annesine döndü! Neden şimdi? #shorts #GülşahGök"
-    },
-    {
       "ts": "2026-12-26T21:36:43",
       "status": "error",
       "error": "YouTube upload failed"
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "5nxLpfF0AgQ",
       "title": "Süreyya Yalçın: Eşi neden"
+    },
+    {
+      "ts": "2026-12-30T21:06:35",
+      "status": "ok",
+      "video_id": "h6mIKb7CdKA",
+      "title": "Seher'in fantezileri sonrası Ahmet'e 300 bin senet! Nasıl? #shorts #tv"
     }
   ]
 }
