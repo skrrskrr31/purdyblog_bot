@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-26T15:24:24",
-      "status": "ok",
-      "video_id": "zaka8Evdt2I",
-      "title": "Acun Ilıcalı'dan Hadise: Murat'la aşk mı? #shorts #acunilıcalıdanhadise"
-    },
-    {
       "ts": "2026-12-26T17:11:09",
       "status": "ok",
       "video_id": "m7mZ_vOvKrM",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "UGxuG3j2v-o",
       "title": "Cemil İpekçi aniden hastaneye neden kaldırıldı? #cemili̇pekçi #shorts"
+    },
+    {
+      "ts": "2026-12-30T16:40:59",
+      "status": "ok",
+      "video_id": "3c8Uo7dm3a0",
+      "title": "Abuzer'in yoğun bakımı? #shorts #çiçektaksininabuzeriselimerdoğan #Şok"
     }
   ]
 }
