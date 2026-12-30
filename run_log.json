@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-26T17:11:09",
-      "status": "ok",
-      "video_id": "m7mZ_vOvKrM",
-      "title": "Kıvanç Tatlıtuğ 'Neyini soracaksınız?' #kıvançtatlıtuğdanneyini #shorts"
-    },
-    {
       "ts": "2026-12-26T19:19:04",
       "status": "ok",
       "video_id": "aKGGQWWBJeQ",
@@ -119,6 +113,12 @@
       "status": "ok",
       "video_id": "3c8Uo7dm3a0",
       "title": "Abuzer'in yoğun bakımı? #shorts #çiçektaksininabuzeriselimerdoğan #Şok"
+    },
+    {
+      "ts": "2026-12-30T18:54:34",
+      "status": "ok",
+      "video_id": "5nxLpfF0AgQ",
+      "title": "Süreyya Yalçın: Eşi neden"
     }
   ]
 }
