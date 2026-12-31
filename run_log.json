@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-27T22:00:55",
-      "status": "ok",
-      "video_id": "ulyYNaeUICc",
-      "title": "Kylie Jenner’ın arabasında Kocaelispor adı? #kyliejennerın #shorts"
-    },
-    {
       "ts": "2026-12-28T14:00:59",
       "status": "ok",
       "video_id": "c9ACLpMP47Q",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "GO1JQLg63P8",
       "title": "Ünlüleri saran 9 milyarlık uyuşturucu skandalı neydi? #shorts #magazin"
+    },
+    {
+      "ts": "2026-12-31T23:21:19",
+      "status": "ok",
+      "video_id": "QNSATilJCdw",
+      "title": "30 bin TL'lik doğalgaz faturası 13 bine nasıl indi? #eceerken #shorts"
     }
   ]
 }
