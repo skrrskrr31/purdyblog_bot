@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-27T11:40:51",
-      "status": "ok",
-      "video_id": "cUXlIr1gkcg",
-      "title": "Tuğba Özay kırmızı boxer dağıttı! Yılbaşı geleneği? #tuğbaözay #shorts"
-    },
-    {
       "ts": "2026-12-27T15:46:51",
       "status": "ok",
       "video_id": "99iCMKyXcDw",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "zZGPQ_rr5j4",
       "title": "Lvbel C5'in yeni saçları ne kadar şaşırtıcı? #lvbelc5 #shorts #rap"
+    },
+    {
+      "ts": "2026-12-31T12:57:32",
+      "status": "ok",
+      "video_id": "6nEcHnUlmTY",
+      "title": "Kobra Murat 'evlatlarımsınız' dedi, gelinler şaşkın! #kobramurat #shorts"
     }
   ]
 }
