@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-27T15:46:51",
-      "status": "ok",
-      "video_id": "99iCMKyXcDw",
-      "title": "Adil Şerif'i tabuta koydu! Neden? #taşacakbudenizdeşerifi #shorts"
-    },
-    {
       "ts": "2026-12-27T17:39:49",
       "status": "ok",
       "video_id": "bnGB24U9Lvg",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "6nEcHnUlmTY",
       "title": "Kobra Murat 'evlatlarımsınız' dedi, gelinler şaşkın! #kobramurat #shorts"
+    },
+    {
+      "ts": "2026-12-31T16:51:47",
+      "status": "ok",
+      "video_id": "uAWZZjI45Ok",
+      "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
     }
   ]
 }
