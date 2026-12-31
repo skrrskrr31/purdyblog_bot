@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-27T19:28:30",
-      "status": "ok",
-      "video_id": "Csr50gqXgOY",
-      "title": "Serdar Ortaç tornada mı çalıştı? Şok gerçek! #serdarortaçın #shorts"
-    },
-    {
       "ts": "2026-12-27T22:00:55",
       "status": "ok",
       "video_id": "ulyYNaeUICc",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "bzgYEFD1q-Y",
       "title": "Alina Boz 2027’ye hazır mı? Bebeğiyle pozu! #alinabozdan #shorts"
+    },
+    {
+      "ts": "2026-12-31T21:14:28",
+      "status": "ok",
+      "video_id": "GO1JQLg63P8",
+      "title": "Ünlüleri saran 9 milyarlık uyuşturucu skandalı neydi? #shorts #magazin"
     }
   ]
 }
