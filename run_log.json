@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-27T17:39:49",
-      "status": "ok",
-      "video_id": "bnGB24U9Lvg",
-      "title": "Ala Tokel neden konuştu? Şok detay! #shorts #birandamlayılmazın"
-    },
-    {
       "ts": "2026-12-27T19:28:30",
       "status": "ok",
       "video_id": "Csr50gqXgOY",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "uAWZZjI45Ok",
       "title": "İnanılmaz! Herkes bunu konuşuyor 😱 #shorts"
+    },
+    {
+      "ts": "2026-12-31T19:18:30",
+      "status": "ok",
+      "video_id": "bzgYEFD1q-Y",
+      "title": "Alina Boz 2027’ye hazır mı? Bebeğiyle pozu! #alinabozdan #shorts"
     }
   ]
 }
