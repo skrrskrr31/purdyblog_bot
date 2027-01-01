@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-28T21:52:04",
-      "status": "ok",
-      "video_id": "0WFwOLiZvQE",
-      "title": "Bülent Ersoy gece 40k TL bahşiş bıraktı mı? #bülentersoy #shorts"
-    },
-    {
       "ts": "2026-12-29T00:06:35",
       "status": "ok",
       "video_id": "_vbdDFxMYAo",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "Rh_X9-wT5_s",
       "title": "Hadise'nin 250 bin Euro'luk kolyesi neden pahalı? #shorts#osestürkiye"
+    },
+    {
+      "ts": "2027-01-01T19:16:40",
+      "status": "ok",
+      "video_id": "yDDEs15d0ic",
+      "title": "Bunu kimse beklemiyordu! 😮 #shorts"
     }
   ]
 }
