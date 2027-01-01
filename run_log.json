@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-28T19:33:39",
-      "status": "ok",
-      "video_id": "BX5Rfkx7IcY",
-      "title": "Oktay, Hülya'yı aradı: ne dedi? #shorts #oktaykaynarcahülyaavşarı"
-    },
-    {
       "ts": "2026-12-28T21:52:04",
       "status": "ok",
       "video_id": "0WFwOLiZvQE",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "nF59_Wqblmw",
       "title": "Hülya Avşar yılbaşı sahnesinde para atan seyirciyi uyardı #hülyaavşarı #shorts"
+    },
+    {
+      "ts": "2027-01-01T16:59:02",
+      "status": "ok",
+      "video_id": "Rh_X9-wT5_s",
+      "title": "Hadise'nin 250 bin Euro'luk kolyesi neden pahalı? #shorts#osestürkiye"
     }
   ]
 }
