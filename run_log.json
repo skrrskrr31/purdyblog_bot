@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-29T00:06:35",
-      "status": "ok",
-      "video_id": "_vbdDFxMYAo",
-      "title": "Hastaneden 11.679₺ çıktı! Şok mu? #testotaylan #shorts"
-    },
-    {
       "ts": "2026-12-29T01:40:25",
       "status": "ok",
       "video_id": "TtRiHXwncI0",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "yDDEs15d0ic",
       "title": "Bunu kimse beklemiyordu! 😮 #shorts"
+    },
+    {
+      "ts": "2027-01-01T21:37:36",
+      "status": "ok",
+      "video_id": "bj40tUBnVi8",
+      "title": "Devrim Özkan O Ses'e çıktı! Şok an neydi? #shorts #devrimözkanosese"
     }
   ]
 }
