@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-29T01:40:25",
-      "status": "ok",
-      "video_id": "TtRiHXwncI0",
-      "title": "Alper Rende inek dışkısıyla ne yaptı? #shorts #alperrendehindistandaki"
-    },
-    {
       "ts": "2026-12-29T13:25:24",
       "status": "ok",
       "video_id": "y4g6mRm8h7o",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "bj40tUBnVi8",
       "title": "Devrim Özkan O Ses'e çıktı! Şok an neydi? #shorts #devrimözkanosese"
+    },
+    {
+      "ts": "2027-01-01T23:26:25",
+      "status": "ok",
+      "video_id": "F4X4SVL80V8",
+      "title": "Yunus Emre Özden Acun Ilıcalı'ya neden veda etti? #shorts #acunilıcalıya"
     }
   ]
 }
