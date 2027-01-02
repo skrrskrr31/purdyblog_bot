@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-29T21:45:52",
-      "status": "ok",
-      "video_id": "QIsmcFleJZ0",
-      "title": "Survivor 2027 gecikti! Acun Ilıcalı şaşkın mı? #shorts #acunilıcalı"
-    },
-    {
       "ts": "2026-12-29T23:19:54",
       "status": "ok",
       "video_id": "E0MrUJRBk1o",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "04YTECIrNpc",
       "title": "İmam mezarda ne dedi? 'Ses bir daha gelmez' #ferditayfurun #shorts"
+    },
+    {
+      "ts": "2027-01-02T19:54:47",
+      "status": "ok",
+      "video_id": "X6eChBa_KhM",
+      "title": "Ebru Şahin -6°C’de bikiniyle denize girdi! Nasıl? #ebruşahin #shorts"
     }
   ]
 }
