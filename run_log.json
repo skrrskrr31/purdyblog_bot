@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-29T19:27:42",
-      "status": "ok",
-      "video_id": "Qptx8L42eCA",
-      "title": "Canlı karides ve timsah eti Midyeci Ahmet ne yaptı? #shorts #midyeciahmetten"
-    },
-    {
       "ts": "2026-12-29T21:45:52",
       "status": "ok",
       "video_id": "QIsmcFleJZ0",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "YTOn-4ZFC98",
       "title": "Saba Tümer'ün fotoğrafı gerçek mi? Şok! #sabatümeri #shorts #viral"
+    },
+    {
+      "ts": "2027-01-02T17:44:48",
+      "status": "ok",
+      "video_id": "04YTECIrNpc",
+      "title": "İmam mezarda ne dedi? 'Ses bir daha gelmez' #ferditayfurun #shorts"
     }
   ]
 }
