@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-29T13:25:24",
-      "status": "ok",
-      "video_id": "y4g6mRm8h7o",
-      "title": "Altın sarısı saçlarıyla Pelin Akil neden şaşırtıyor? #pelinakil #shorts"
-    },
-    {
       "ts": "2026-12-29T16:52:06",
       "status": "ok",
       "video_id": "spil-H1XQ8Y",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "F4X4SVL80V8",
       "title": "Yunus Emre Özden Acun Ilıcalı'ya neden veda etti? #shorts #acunilıcalıya"
+    },
+    {
+      "ts": "2027-01-02T12:01:11",
+      "status": "ok",
+      "video_id": "AaDNfW9RUDc",
+      "title": "Elif Buse Doğan kostümle ne yaptı? #elifbusedoğan #shorts #2024"
     }
   ]
 }
