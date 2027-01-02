@@ -2,12 +2,6 @@
   "bot": "purdyblog",
   "runs": [
     {
-      "ts": "2026-12-29T16:52:06",
-      "status": "ok",
-      "video_id": "spil-H1XQ8Y",
-      "title": "Mahsun Kırmızıgül'ün 16,5 mln TL'lik yılbaşı ücreti? #shorts #Yılbaşı"
-    },
-    {
       "ts": "2026-12-29T19:27:42",
       "status": "ok",
       "video_id": "Qptx8L42eCA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "AaDNfW9RUDc",
       "title": "Elif Buse Doğan kostümle ne yaptı? #elifbusedoğan #shorts #2024"
+    },
+    {
+      "ts": "2027-01-02T15:55:11",
+      "status": "ok",
+      "video_id": "YTOn-4ZFC98",
+      "title": "Saba Tümer'ün fotoğrafı gerçek mi? Şok! #sabatümeri #shorts #viral"
     }
   ]
 }
